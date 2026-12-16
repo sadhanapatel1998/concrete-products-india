@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" fill="none">
+  <rect width="800" height="1000" fill="#F3F7FB"/>
+  <rect x="32" y="32" width="736" height="936" stroke="#194A78" stroke-width="2" stroke-dasharray="8 6" fill="#FFFFFF"/>
+  <circle cx="400" cy="390" r="110" fill="#E6EFF7" stroke="#194A78" stroke-width="2"/>
+  <path d="M230 720C230 620 306 550 400 550C494 550 570 620 570 720" fill="#E6EFF7" stroke="#194A78" stroke-width="2"/>
+  <text x="400" y="820" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="22" font-weight="800" fill="#071C32">MR. R. PANKAJ MATHUR</text>
+  <text x="400" y="860" text-anchor="middle" font-family="DM Sans, Arial, sans-serif" font-size="16" fill="#596879">Founder Photograph — Pending Client Asset</text>
+</svg>

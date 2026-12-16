@@ -1,0 +1,96 @@
+<?php
+/**
+ * Concrete Products India (CPI) — Common HTML5 Document Layout
+ */
+global $siteConfig;
+
+$fullTitle = isset($pageTitle) && $pageTitle !== ''
+    ? $pageTitle . ' | ' . $siteConfig['company_name'] . ' (CPI)'
+    : $siteConfig['company_name'] . ' — ' . $siteConfig['tagline'];
+
+$metaDesc = $pageDescription ?? 'Independent waterproofing consultancy in New Delhi, India offering system selection, technical specifications, leakage investigation, and quality supervision.';
+$canonicalUrl = getCanonicalUrl($siteConfig, $pageCanonicalPath ?? '');
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><?= e($fullTitle) ?></title>
+    <meta name="description" content="<?= e($metaDesc) ?>">
+    <meta name="robots" content="index, follow">
+    <?php if ($canonicalUrl !== ''): ?>
+        <link rel="canonical" href="<?= e($canonicalUrl) ?>">
+    <?php endif; ?>
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="<?= e($ogType ?? 'website') ?>">
+    <meta property="og:title" content="<?= e($fullTitle) ?>">
+    <meta property="og:description" content="<?= e($metaDesc) ?>">
+    <meta property="og:site_name" content="<?= e($siteConfig['company_name']) ?>">
+    <?php if ($canonicalUrl !== ''): ?>
+        <meta property="og:url" content="<?= e($canonicalUrl) ?>">
+    <?php endif; ?>
+
+    <!-- Google Fonts: Manrope (Headings) & DM Sans (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Vendor CSS (CDN) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/css/glightbox.min.css" rel="stylesheet">
+
+    <!-- CPI Custom Styles -->
+    <link href="assets/css/style.css" rel="stylesheet">
+    <link href="assets/css/animations.css" rel="stylesheet">
+    <link href="assets/css/responsive.css" rel="stylesheet">
+
+    <!-- Organisation Structured Data (Verified Details Only) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": <?= json_encode($siteConfig['company_name']) ?>,
+        "description": <?= json_encode($siteConfig['industry']) ?>,
+        "founder": {
+            "@type": "Person",
+            "name": <?= json_encode($siteConfig['founder_name']) ?>
+        },
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "New Delhi",
+            "addressCountry": "IN"
+        }
+    }
+    </script>
+    <?php if (!empty($pageSchemaJson)): ?>
+        <script type="application/ld+json"><?= $pageSchemaJson ?></script>
+    <?php endif; ?>
+</head>
+<body class="cpi-body">
+
+<?php require __DIR__ . '/header.php'; ?>
+
+<main id="main-content">
+    <?= $content ?? '' ?>
+</main>
+
+<?php require __DIR__ . '/footer.php'; ?>
+
+<!-- Vendor JS (Deferred) -->
+<script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/js/glightbox.min.js"></script>
+
+<!-- CPI Custom Scripts -->
+<script defer src="assets/js/main.js"></script>
+<script defer src="assets/js/animations.js"></script>
+<script defer src="assets/js/sliders.js"></script>
+<script defer src="assets/js/forms.js"></script>
+</body>
+</html>

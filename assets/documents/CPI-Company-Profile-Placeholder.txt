@@ -1,0 +1,9 @@
+CONCRETE PRODUCTS INDIA (CPI) — COMPANY PROFILE PLACEHOLDER
+===============================================================
+Tagline: Right Guidance. Right System. Lasting Protection.
+Location: New Delhi, India
+Founder: Mr. R. Pankaj Mathur
+
+NOTE: Replace this placeholder file in assets/documents/ with the
+client-approved PDF Company Profile and update 'company_profile_url'
+in includes/data.php.

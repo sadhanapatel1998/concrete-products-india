@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#071C32"/>
+  <g stroke="#00A3CE" stroke-opacity="0.22" stroke-width="1">
+    <path d="M0 120H800M0 240H800M0 360H800M0 480H800"/>
+    <path d="M160 0V600M320 0V600M480 0V600M640 0V600"/>
+  </g>
+  <circle cx="400" cy="270" r="95" stroke="#00A3CE" stroke-width="2.5"/>
+  <path d="M360 270H440M400 230V310" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="400" y="450" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">SITE INSPECTION VISUAL PLACEHOLDER</text>
+</svg>

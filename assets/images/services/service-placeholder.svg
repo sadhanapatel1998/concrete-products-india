@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#0A233D"/>
+  <g stroke="#00A3CE" stroke-opacity="0.2" stroke-width="1">
+    <path d="M0 150H800M0 300H800M0 450H800"/>
+    <path d="M200 0V600M400 0V600M600 0V600"/>
+  </g>
+  <rect x="140" y="130" width="520" height="310" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M140 360H660" stroke="#00A3CE" stroke-width="3"/>
+  <text x="400" y="515" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">CONSULTANCY SERVICE VISUAL PLACEHOLDER (800 x 600)</text>
+</svg>

@@ -1,0 +1,275 @@
+<?php
+/**
+ * Concrete Products India (CPI) — Technical Expertise / Waterproofing Systems Data (9 Systems)
+ * Content is educational & professionally written; newly drafted technical claims are flagged
+ * with 'review_status' => 'pending_review' for client technical sign-off prior to publication.
+ */
+
+$systemsList = [
+    [
+        'number'        => '01',
+        'slug'          => 'liquid-applied-waterproofing',
+        'title'         => 'Liquid-Applied Waterproofing',
+        'short_title'   => 'Liquid-Applied Systems',
+        'category'      => 'Seamless Membranes',
+        'review_status' => 'pending_review',
+        'image'         => 'assets/images/expertise/system-membrane.jpg',
+        'summary'       => 'Seamless, monolithic elastomeric membranes ideal for complex geometries, penetrations, and upturns.',
+        'overview'      => 'Liquid-applied waterproofing membranes (LAMs) cure in situ to form a continuous, joint-free elastomeric barrier bonded directly to the substrate. Because there are no lap seams, they excel around complex MEP penetrations, parapet corners, and irregular roof profiles.',
+        'applications'  => ['Complex Roofs & Terraces', 'Podiums & Balconies', 'Wet Areas & Planter Boxes', 'Refurbishment Overlays'],
+        'advantages'    => [
+            'Seamless monolithic coverage without vulnerable lap joints.',
+            'Full adhesion prevents lateral water tracking beneath the membrane.',
+            'Easily details around pipes, drains, and structural protrusions.',
+        ],
+        'limitations'   => [
+            'Requires strict substrate dryness and weather control during application.',
+            'Final dry film thickness (DFT) depends heavily on applicator discipline.',
+        ],
+        'selection_considerations' => [
+            'Verify crack-bridging class, UV stability (if exposed), and root resistance (if landscaped).',
+            'Ensure compatibility with primers and topcoats or protection screeds.',
+        ],
+        'qa_considerations' => [
+            'Check wet film thickness (WFT) during application and DFT after curing.',
+            'Verify reinforcing fleece embedment at all corners, coves, and construction joints.',
+        ],
+        'related_services' => ['waterproofing-system-selection', 'quality-assessment', 'technical-specifications'],
+    ],
+    [
+        'number'        => '02',
+        'slug'          => 'polyurethane-waterproofing-membranes',
+        'title'         => 'Polyurethane Waterproofing Membranes',
+        'short_title'   => 'Polyurethane (PU) Membranes',
+        'category'      => 'Elastomeric Coatings',
+        'review_status' => 'pending_review',
+        'image'         => 'assets/images/expertise/system-membrane.jpg',
+        'summary'       => 'High-elongation, crack-bridging aromatic and aliphatic polyurethane systems for demanding roofs and decks.',
+        'overview'      => 'Polyurethane (PU) waterproofing membranes offer high elasticity, strong tensile properties, and reliable crack-bridging capability under thermal movement. Available in single- and two-component formulations, aromatic PUs are typically protected by screeds while aliphatic PUs resist UV exposure.',
+        'applications'  => ['Exposed & Protected Terraces', 'Vehicular Parking Decks', 'Podium Slabs', 'Balconies & Wet Areas'],
+        'advantages'    => [
+            'High elongation and dynamic crack-bridging performance.',
+            'Fast curing options in two-component or moisture-triggered grades.',
+            'Aliphatic grades offer durable UV and weathering resistance.',
+        ],
+        'limitations'   => [
+            'Sensitive to substrate moisture (risk of pinholing/blistering without proper moisture-barrier primer).',
+            'Aromatic grades chalk under direct sunlight if left unprotected.',
+        ],
+        'selection_considerations' => [
+            'Distinguish clearly between exposed aliphatic topcoats and screed-protected aromatic bases.',
+            'Evaluate ponding water resistance for flat roofs with minimal slopes.',
+        ],
+        'qa_considerations' => [
+            'Test concrete moisture content prior to priming.',
+            'Monitor consumption rates (kg/m²) and inter-coat recoat windows.',
+        ],
+        'related_services' => ['waterproofing-system-selection', 'material-selection-advisory', 'project-supervision'],
+    ],
+    [
+        'number'        => '03',
+        'slug'          => 'acrylic-and-polymer-modified-coatings',
+        'title'         => 'Acrylic & Polymer-Modified Coatings',
+        'short_title'   => 'Acrylic & Polymer Coatings',
+        'category'      => 'Elastomeric & Cementitious Hybrids',
+        'review_status' => 'pending_review',
+        'image'         => 'assets/images/expertise/system-membrane.jpg',
+        'summary'       => 'UV-stable elastomeric acrylics and polymer-modified systems for exposed roofs, facades, and light-duty wet zones.',
+        'overview'      => 'Acrylic elastomeric coatings provide breathable, UV-resistant protection for roofs and external walls, while polymer-modified cementitious coatings combine cementitious rigidity with polymer flexibility for wet areas and light waterproofing duties.',
+        'applications'  => ['Sloped & Non-Ponding Roofs', 'Exterior Facades & Parapets', 'Internal Wet Areas (Polymer-Modified)', 'Solar-Reflective Cool Roofs'],
+        'advantages'    => [
+            'Excellent UV stability and solar reflectivity in white/light acrylic grades.',
+            'Water-based, low-VOC formulations suitable for occupied buildings.',
+            'Cost-effective for appropriate non-ponding exposures.',
+        ],
+        'limitations'   => [
+            'Pure acrylics soften under prolonged standing/ponding water.',
+            'Lower hydrostatic pressure resistance compared to PU or sheet membranes.',
+        ],
+        'selection_considerations' => [
+            'Confirm positive drainage slopes (minimum 1:80 to 1:100) before specifying acrylics.',
+            'Avoid using standard acrylics in buried podiums or below-grade zones.',
+        ],
+        'qa_considerations' => [
+            'Verify fabric/mesh reinforcement at cracks and parapet fillets.',
+            'Ensure multi-coat cross-directional application.',
+        ],
+        'related_services' => ['material-selection-advisory', 'waterproofing-audits', 'remedial-consultancy'],
+    ],
+    [
+        'number'        => '04',
+        'slug'          => 'cementitious-waterproofing',
+        'title'         => 'Cementitious Waterproofing',
+        'short_title'   => 'Cementitious Systems',
+        'category'      => 'Mineral & Two-Component Systems',
+        'review_status' => 'pending_review',
+        'image'         => 'assets/images/expertise/system-membrane.jpg',
+        'summary'       => 'Rigid and flexible polymer-cementitious coatings suited for internal wet areas, water tanks, and damp Substrates.',
+        'overview'      => 'Cementitious waterproofing ranges from rigid mineral slurries to flexible two-component acrylic-cementitious membranes. Because they are vapour-permeable and bond well to damp concrete, they are widely used in bathrooms, sunken slabs, water tanks, and internal basement linings.',
+        'applications'  => ['Bathrooms & Sunken Slabs', 'Potable Water Tanks', 'Swimming Pool Shells', 'Lift Pits & Internal Damp Control'],
+        'advantages'    => [
+            'Compatible with damp (SSD) concrete substrates.',
+            'Excellent adhesion to cementitious screeds and tile adhesives.',
+            'Available in certified potable-water-safe formulations.',
+        ],
+        'limitations'   => [
+            'Rigid grades cannot bridge active structural or thermal cracks.',
+            'Not suitable for exposed UV-facing roofs without protective toppings.',
+        ],
+        'selection_considerations' => [
+            'Select flexible 2K polymer-modified grades where minor movement is expected.',
+            'Verify potable water contact certification for overhead/underground tanks.',
+        ],
+        'qa_considerations' => [
+            'Enforce strict pre-wetting (SSD) without standing water.',
+            'Protect applied coats from rapid drying and follow with 48-hour ponding tests.',
+        ],
+        'related_services' => ['waterproofing-consultancy', 'quality-assessment', 'technical-specifications'],
+    ],
+    [
+        'number'        => '05',
+        'slug'          => 'sheet-and-bituminous-membranes',
+        'title'         => 'Sheet & Bituminous Membranes',
+        'short_title'   => 'Sheet & Bituminous Membranes',
+        'category'      => 'Preformed Sheet Systems',
+        'review_status' => 'pending_review',
+        'image'         => 'assets/images/expertise/system-membrane.jpg',
+        'summary'       => 'Factory-controlled thickness membranes (APP, SBS, HDPE, TPO/PVC) for basements, podiums, and large roofs.',
+        'overview'      => 'Preformed sheet membranes—including modified bituminous (APP/SBS) felts and synthetic polymeric sheets (pre-applied HDPE, TPO, PVC, EPDM)—deliver uniform factory-manufactured thickness, eliminating site film-thickness variability.',
+        'applications'  => ['Substructure Rafts (Pre-applied HDPE)', 'Retaining Walls', 'Large Commercial Roofs (TPO/PVC)', 'Podiums & Plaza Decks (APP/SBS)'],
+        'advantages'    => [
+            'Guaranteed uniform thickness and puncture resistance.',
+            'Pre-applied HDPE membranes form an integral mechanical/chemical bond to poured concrete.',
+            'Immediate protection upon installation.',
+        ],
+        'limitations'   => [
+            'Seam integrity (torch-welding, hot-air welding, or taping) is critical and requires skilled crews.',
+            'Complex penetrations require prefabricated boots or liquid-detailing hybrids.',
+        ],
+        'selection_considerations' => [
+            'Specify root-resistant grades for landscaped podiums.',
+            'Consider torch-free self-adhesive or hot-air welded systems where open flames are restricted.',
+        ],
+        'qa_considerations' => [
+            'Inspect 100% of end-laps, side-laps, and T-joints.',
+            'Verify protection board installation immediately prior to backfill or screed.',
+        ],
+        'related_services' => ['boq-and-tender-consultancy', 'project-supervision', 'waterproofing-system-selection'],
+    ],
+    [
+        'number'        => '06',
+        'slug'          => 'crystalline-waterproofing',
+        'title'         => 'Crystalline Waterproofing',
+        'short_title'   => 'Crystalline Systems',
+        'category'      => 'Integral & Surface Penetrating',
+        'review_status' => 'pending_review',
+        'image'         => 'assets/images/expertise/system-membrane.jpg',
+        'summary'       => 'Integral admixtures and surface slurries that grow insoluble crystals within concrete pores to block water paths.',
+        'overview'      => 'Crystalline waterproofing technology reacts with moisture and unhydrated cement byproducts inside concrete capillaries to form insoluble crystalline formations. Used as a concrete admixture or surface-applied slurry, it enhances concrete impermeability and self-heals hairline static cracks.',
+        'applications'  => ['Basement Rafts & Retaining Walls', 'Water Retaining Structures', 'Sewage & Effluent Tanks', 'Lift Pits & Tunnels'],
+        'advantages'    => [
+            'Becomes a permanent part of the concrete matrix—cannot be punctured during backfill.',
+            'Self-seals static hairline cracks up to specified limits in the presence of moisture.',
+            'Reduces construction schedule time when used as an integral admixture.',
+        ],
+        'limitations'   => [
+            'Does NOT bridge dynamic or wide structural cracks and does NOT replace waterstops at joints.',
+            'Requires well-compacted, honeycombing-free concrete.',
+        ],
+        'selection_considerations' => [
+            'Always pair integral crystalline concrete with dedicated waterbars and joint treatments.',
+            'Verify dosage compatibility with concrete mix design (OPC/PPC/slag/fly ash).',
+        ],
+        'qa_considerations' => [
+            'Verify batching plant dosing records and concrete slump/compaction on site.',
+            'Ensure proper curing of surface-applied crystalline slurries.',
+        ],
+        'related_services' => ['waterproofing-consultancy', 'material-selection-advisory', 'waterproofing-audits'],
+    ],
+    [
+        'number'        => '07',
+        'slug'          => 'injection-grouting',
+        'title'         => 'Injection Grouting',
+        'short_title'   => 'Injection Grouting',
+        'category'      => 'Remedial & Subsurface Sealing',
+        'review_status' => 'pending_review',
+        'image'         => 'assets/images/expertise/system-membrane.jpg',
+        'summary'       => 'Targeted PU, acrylic gel, epoxy, and cementitious grouting to arrest active leaks and fill concrete voids.',
+        'overview'      => 'Injection grouting delivers specialised resins or mineral grouts under controlled pressure into cracks, honeycombs, cold joints, or soil-concrete interfaces. It is a primary tool for arresting active hydrostatic leaks in existing basements and tunnels.',
+        'applications'  => ['Active Basement & Lift-Pit Leaks', 'Honeycombed Concrete Elements', 'Construction & Cold Joints', 'Curtain Grouting Behind Retaining Walls'],
+        'advantages'    => [
+            'Arrests active water flow even from the negative (accessible) side.',
+            'Minimises structural demolition in occupied buildings.',
+        ],
+        'limitations'   => [
+            'Incorrect resin selection or excessive pressure can worsen cracks or fail to seal permanently.',
+            'Hydrophobic PU foams may shrink if exposed to prolonged wet-dry cycles without follow-up sealing.',
+        ],
+        'selection_considerations' => [
+            'Match grout chemistry to purpose: expanding PU for water cut-off, flexible acrylic/PU gels for joints, epoxy for structural bonding.',
+            'Verify packer spacing, drilling angle, and pressure limits.',
+        ],
+        'qa_considerations' => [
+            'Confirm grout travel between adjacent ports and monitor for resin wastage.',
+            'Follow water cut-off with appropriate surface sealing.',
+        ],
+        'related_services' => ['leakage-investigation', 'remedial-consultancy', 'project-supervision'],
+    ],
+    [
+        'number'        => '08',
+        'slug'          => 'hydrophobic-joint-sealing-systems',
+        'title'         => 'Hydrophobic Joint Sealing Systems',
+        'short_title'   => 'Joint Sealing Systems',
+        'category'      => 'Movement & Construction Joints',
+        'review_status' => 'pending_review',
+        'image'         => 'assets/images/expertise/system-membrane.jpg',
+        'summary'       => 'Engineered waterstops, hydrophilic strips, preformed joint tapes, and elastomeric sealants for structural joints.',
+        'overview'      => 'Construction joints, expansion joints, and tie-rod penetrations account for a disproportionate share of building leaks. CPI specifies integrated joint-sealing assemblies—combining internal waterbars, hydrophilic swellable strips, external TPE tapes, and movement-rated sealants.',
+        'applications'  => ['Basement Expansion Joints', 'Podium Movement Joints', 'Retaining Wall Cold Joints', 'Facade & Precast Panel Joints'],
+        'advantages'    => [
+            'Accommodates predictable structural, thermal, and seismic movement.',
+            'Provides multi-barrier redundancy at high-risk concrete discontinuities.',
+        ],
+        'limitations'   => [
+            'Hydrophilic strips can pre-swell prematurely if exposed to rainwater before concreting.',
+            'Sealant adhesion fails if joint widths/depths violate 2:1 aspect ratios or lack backer rods.',
+        ],
+        'selection_considerations' => [
+            'Calculate expected joint movement range before selecting joint tape or sealant.',
+            'Ensure chemical compatibility between joint tapes, epoxy adhesives, and adjacent membranes.',
+        ],
+        'qa_considerations' => [
+            'Inspect waterstop continuity and tie-wire fixing prior to concrete pour.',
+            'Verify clean, dust-free joint arrises and correct backer rod placement.',
+        ],
+        'related_services' => ['technical-specifications', 'waterproofing-audits', 'project-supervision'],
+    ],
+    [
+        'number'        => '09',
+        'slug'          => 'structural-rehabilitation-and-protective-coatings',
+        'title'         => 'Structural Rehabilitation & Protective Coatings',
+        'short_title'   => 'Structural Rehabilitation',
+        'category'      => 'Concrete Repair & Protection',
+        'review_status' => 'pending_review',
+        'image'         => 'assets/images/expertise/system-membrane.jpg',
+        'summary'       => 'Integrated concrete repair, corrosion mitigation, and anti-carbonation coatings for distressed structures.',
+        'overview'      => 'Prolonged water ingress leads to reinforcement corrosion, concrete delamination, and carbonation. Structural rehabilitation combines damaged concrete removal, rebar passivation, polymer-modified repair mortars, and breathable anti-carbonation or chemical-resistant protective coatings.',
+        'applications'  => ['Spalled RCC Slabs & Columns', 'Distressed Overhead Water Tanks', 'Industrial & Coastal Structures', 'Heritage & Institutional Buildings'],
+        'advantages'    => [
+            'Addresses both the moisture source and the resulting structural deterioration.',
+            'Anti-carbonation coatings slow CO2 and chloride ingress.',
+        ],
+        'limitations'   => [
+            'Applying coatings over active corrosion without repairing rebar only masks deterioration.',
+        ],
+        'selection_considerations' => [
+            'Coordinate with structural engineers where load-bearing section loss is observed.',
+            'Specify breathability (vapour permeability) alongside CO2 diffusion resistance.',
+        ],
+        'qa_considerations' => [
+            'Verify sound concrete substrate, rebar cleaning/priming, and repair mortar curing.',
+            'Conduct pull-off adhesion checks on critical rehabilitation packages.',
+        ],
+        'related_services' => ['remedial-consultancy', 'leakage-investigation', 'quality-assessment'],
+    ],
+];

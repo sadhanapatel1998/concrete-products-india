@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F3F7FB"/>
+  <rect x="40" y="40" width="720" height="520" stroke="#194A78" stroke-width="2" fill="#FFFFFF"/>
+  <g stroke="#DDE6EF" stroke-width="1">
+    <path d="M40 140H760M40 240H760M40 340H760M40 440H760"/>
+    <path d="M180 40V560M360 40V560M540 40V560"/>
+  </g>
+  <rect x="120" y="110" width="260" height="360" fill="#071C32" fill-opacity="0.9"/>
+  <rect x="410" y="190" width="250" height="280" fill="#194A78" fill-opacity="0.85"/>
+  <path d="M90 470H710" stroke="#00A3CE" stroke-width="3"/>
+  <text x="400" y="525" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="15" font-weight="700" fill="#194A78">ARCHITECTURAL PHOTOGRAPHY PLACEHOLDER — REPLACE WITH APPROVED ASSET</text>
+</svg>

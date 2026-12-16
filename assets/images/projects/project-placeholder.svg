@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" fill="none">
+  <rect width="1200" height="800" fill="#F3F7FB"/>
+  <rect x="48" y="48" width="1104" height="704" fill="#FFFFFF" stroke="#194A78" stroke-width="2"/>
+  <rect x="180" y="150" width="840" height="420" fill="#071C32"/>
+  <path d="M180 480H1020" stroke="#00A3CE" stroke-width="3"/>
+  <text x="600" y="365" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">APPROVED PROJECT PHOTOGRAPH PENDING CLIENT SUPPLY</text>
+  <text x="600" y="655" text-anchor="middle" font-family="DM Sans, Arial, sans-serif" font-size="16" fill="#596879">Placeholder Frame (1200 x 800) — Replace only with verified CPI project photography</text>
+</svg>

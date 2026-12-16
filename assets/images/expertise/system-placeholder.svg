@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#142538"/>
+  <rect x="120" y="160" width="560" height="50" fill="#194A78"/>
+  <rect x="120" y="210" width="560" height="16" fill="#00A3CE"/>
+  <rect x="120" y="226" width="560" height="170" fill="#25586A" fill-opacity="0.45" stroke="#DDE6EF" stroke-opacity="0.3"/>
+  <text x="400" y="485" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">WATERPROOFING SYSTEM CROSS-SECTION PLACEHOLDER</text>
+</svg>

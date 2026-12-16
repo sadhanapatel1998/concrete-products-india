@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="56" viewBox="0 0 220 56" fill="none">
+  <!-- Placeholder Brand Mark for Concrete Products India (Replace with official cpi-logo.jpeg) -->
+  <rect x="2" y="6" width="44" height="44" rx="4" fill="#194A78"/>
+  <path d="M12 38V20L24 13L36 20V38" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M8 38H40" stroke="#00A3CE" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M24 22C24 22 20 26.5 20 29.2C20 31.4 21.8 33.2 24 33.2C26.2 33.2 28 31.4 28 29.2C28 26.5 24 22 24 22Z" fill="#00A3CE"/>
+  <text x="56" y="25" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="14" fill="#071C32" letter-spacing="0.4">CONCRETE PRODUCTS</text>
+  <text x="56" y="40" font-family="Manrope, Arial, sans-serif" font-weight="700" font-size="11" fill="#194A78" letter-spacing="2.2">INDIA (CPI)</text>
+  <rect x="56" y="45" width="76" height="2" fill="#00A3CE"/>
+</svg>

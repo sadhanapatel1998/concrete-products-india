@@ -1,0 +1,162 @@
+/* ==========================================================================
+   Concrete Products India (CPI) — Dedicated Responsive Styles
+   Breakpoints covered: 320px, 375px, 425px, 576px, 768px, 992px, 1200px, 1366px, 1440px, 1920px
+   ========================================================================== */
+
+@media (min-width: 1200px) and (max-width: 1380px) {
+    .container-xxl {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+}
+
+@media (max-width: 1399.98px) {
+    .cpi-nav-link {
+        font-size: 0.86rem;
+    }
+    .cpi-header-right {
+        gap: 1.1rem;
+    }
+}
+
+@media (max-width: 1199.98px) {
+    .cpi-header-upper-inner {
+        height: 70px;
+    }
+    .cpi-header {
+        border-bottom: 2px solid var(--cpi-accent);
+    }
+    .cpi-pillars-wrap {
+        min-height: 390px;
+    }
+    .cpi-timeline-grid {
+        grid-template-columns: repeat(4, 1fr);
+        row-gap: 2rem;
+    }
+    .cpi-timeline-line {
+        display: none;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .cpi-credibility-strip {
+        margin-top: -2rem;
+    }
+    .cpi-credibility-box {
+        padding: 1.25rem;
+    }
+    .cpi-about-img-sub {
+        position: relative;
+        right: auto;
+        width: 72%;
+        margin-top: -2.5rem;
+        margin-left: auto;
+    }
+    .cpi-about-visual {
+        padding-bottom: 0;
+    }
+    .cpi-pillars-wrap {
+        flex-direction: column;
+        min-height: auto;
+    }
+    .cpi-pillar-panel,
+    .cpi-pillar-panel.is-active,
+    .cpi-pillar-panel:hover {
+        flex: none;
+        padding: 1.65rem;
+    }
+    .cpi-why-visual {
+        position: static;
+        margin-top: 1.5rem;
+    }
+    .cpi-timeline-grid {
+        grid-template-columns: 1fr;
+        gap: 1.35rem;
+        padding-left: 1rem;
+        border-left: 2px solid var(--cpi-border);
+    }
+    .cpi-timeline-step {
+        display: flex;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+    .cpi-timeline-node {
+        width: 42px;
+        height: 42px;
+        flex-shrink: 0;
+        margin-bottom: 0;
+        font-size: 0.88rem;
+    }
+    .cpi-hero-controls {
+        bottom: 3.5rem;
+    }
+    .cpi-hero-markers {
+        display: none;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .cpi-hero-swiper,
+    .cpi-hero-slide {
+        min-height: 540px;
+    }
+    .cpi-hero-slide {
+        padding: 3.5rem 0 6.25rem;
+    }
+    .cpi-hero-progress {
+        width: 85px;
+    }
+    .cpi-scroll-indicator {
+        display: none;
+    }
+    .cpi-building-stage {
+        padding: 1rem;
+    }
+    .cpi-hotspot-btn {
+        width: 24px;
+        height: 24px;
+    }
+    .cpi-hotspot-panel {
+        padding: 1.35rem;
+    }
+    .cpi-footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .cpi-brand-logo {
+        max-height: 40px;
+    }
+    .cpi-hero-actions .cpi-btn {
+        width: 100%;
+        justify-content: center;
+    }
+    .cpi-exp-badge {
+        left: 0.75rem;
+        bottom: 0.75rem;
+        padding: 0.85rem 1rem;
+    }
+    .cpi-exp-badge strong {
+        font-size: 1.5rem;
+    }
+    .cpi-floating-actions {
+        right: 0.75rem;
+        bottom: 0.75rem;
+    }
+    .cpi-float-btn,
+    .cpi-back-to-top {
+        width: 42px;
+        height: 42px;
+    }
+}
+
+@media (max-width: 374.98px) {
+    .cpi-hero-title {
+        font-size: 1.95rem;
+    }
+    .cpi-section-title {
+        font-size: 1.75rem;
+    }
+}

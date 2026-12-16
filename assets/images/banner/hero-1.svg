@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="900" viewBox="0 0 1920 900" fill="none">
+  <defs>
+    <linearGradient id="h1bg" x1="0" y1="0" x2="1920" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#041322"/>
+      <stop offset="55%" stop-color="#0A2745"/>
+      <stop offset="100%" stop-color="#194A78"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="900" fill="url(#h1bg)"/>
+  <g stroke="#00A3CE" stroke-opacity="0.14" stroke-width="1">
+    <path d="M0 150H1920M0 300H1920M0 450H1920M0 600H1920M0 750H1920"/>
+    <path d="M960 0V900M1160 0V900M1360 0V900M1560 0V900M1760 0V900"/>
+  </g>
+  <!-- Architectural High-Rise Elevation Lines -->
+  <g stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.5">
+    <rect x="1080" y="140" width="260" height="640" fill="#071C32" fill-opacity="0.5"/>
+    <rect x="1340" y="240" width="220" height="540" fill="#0E345A" fill-opacity="0.45"/>
+    <rect x="1560" y="340" width="190" height="440" fill="#071C32" fill-opacity="0.55"/>
+    <path d="M1080 220H1340M1080 300H1340M1080 380H1340M1080 460H1340M1080 540H1340M1080 620H1340M1080 700H1340"/>
+    <path d="M1340 320H1560M1340 400H1560M1340 480H1560M1340 560H1560M1340 640H1560M1340 720H1560"/>
+  </g>
+  <path d="M1020 780H1820" stroke="#00A3CE" stroke-width="3"/>
+  <path d="M1080 140L1210 90L1340 140" stroke="#00A3CE" stroke-width="2" stroke-dasharray="6 4"/>
+</svg>

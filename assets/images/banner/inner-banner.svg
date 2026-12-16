@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="550" viewBox="0 0 1920 550" fill="none">
+  <rect width="1920" height="550" fill="#071C32"/>
+  <g stroke="#00A3CE" stroke-opacity="0.14" stroke-width="1">
+    <path d="M0 110H1920M0 220H1920M0 330H1920M0 440H1920"/>
+    <path d="M320 0V550M640 0V550M960 0V550M1280 0V550M1600 0V550"/>
+  </g>
+  <rect x="1200" y="90" width="520" height="370" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.5"/>
+  <path d="M1200 280H1720" stroke="#00A3CE" stroke-opacity="0.4" stroke-width="2"/>
+</svg>

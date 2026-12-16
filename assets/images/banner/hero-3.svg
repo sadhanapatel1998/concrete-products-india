@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="900" viewBox="0 0 1920 900" fill="none">
+  <defs>
+    <linearGradient id="h3bg" x1="0" y1="0" x2="1920" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#041322"/>
+      <stop offset="50%" stop-color="#071C32"/>
+      <stop offset="100%" stop-color="#194A78"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="900" fill="url(#h3bg)"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5">
+    <path d="M1000 580H1780V740H1000Z"/>
+    <path d="M1040 240H1740V580H1040Z"/>
+    <path d="M1000 580L1390 420L1780 580" stroke="#00A3CE" stroke-opacity="0.5"/>
+  </g>
+</svg>
