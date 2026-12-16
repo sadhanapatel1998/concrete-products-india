@@ -98,13 +98,20 @@
 @media (max-width: 767.98px) {
     .cpi-hero-swiper,
     .cpi-hero-slide {
-        min-height: 540px;
+        min-height: 480px;
     }
     .cpi-hero-slide {
-        padding: 3.5rem 0 6.25rem;
+        padding: 2.5rem 2.75rem 4.25rem;
     }
-    .cpi-hero-progress {
-        width: 85px;
+    .cpi-hero-arrow {
+        width: 36px;
+        height: 36px;
+    }
+    .cpi-hero-prev {
+        left: 0.65rem;
+    }
+    .cpi-hero-next {
+        right: 0.65rem;
     }
     .cpi-scroll-indicator {
         display: none;
@@ -123,6 +130,10 @@
         flex-direction: column;
         text-align: center;
     }
+    .cpi-hero-bg {
+  background-position: center center;
+
+}
 }
 
 @media (max-width: 575.98px) {

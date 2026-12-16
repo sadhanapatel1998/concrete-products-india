@@ -10,17 +10,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const heroEl = document.getElementById('cpiHeroSwiper');
     if (heroEl) {
         const fractionEl = document.getElementById('heroFraction');
-        const progressEl = document.getElementById('heroProgressBar');
-        const pauseBtn = document.getElementById('heroPauseBtn');
-        let isPaused = false;
 
-        const updateProgress = (timeLeft, percentage) => {
-            if (progressEl) {
-                progressEl.style.width = `${Math.round((1 - percentage) * 100)}%`;
-            }
-        };
-
-        const heroSwiper = new Swiper(heroEl, {
+        new Swiper(heroEl, {
             effect: 'fade',
             fadeEffect: { crossFade: true },
             speed: prefersReducedMotion ? 10 : 850,
@@ -41,28 +32,8 @@ document.addEventListener('DOMContentLoaded', () => {
                         fractionEl.textContent = `${current} / ${total}`;
                     }
                 },
-                autoplayTimeLeft(sw, time, progress) {
-                    updateProgress(time, progress);
-                },
             },
         });
-
-        if (pauseBtn && heroSwiper.autoplay) {
-            pauseBtn.addEventListener('click', () => {
-                if (isPaused) {
-                    heroSwiper.autoplay.start();
-                    pauseBtn.innerHTML = '<i class="bi bi-pause-fill"></i>';
-                    pauseBtn.setAttribute('aria-label', 'Pause Slider');
-                    pauseBtn.setAttribute('aria-pressed', 'false');
-                } else {
-                    heroSwiper.autoplay.stop();
-                    pauseBtn.innerHTML = '<i class="bi bi-play-fill"></i>';
-                    pauseBtn.setAttribute('aria-label', 'Play Slider');
-                    pauseBtn.setAttribute('aria-pressed', 'true');
-                }
-                isPaused = !isPaused;
-            });
-        }
     }
 
     // 2. Featured Projects Carousel (partial next slide visible on larger screens)
