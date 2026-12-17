@@ -41,7 +41,8 @@ ob_start();
                             <span class="cpi-eyebrow-line" aria-hidden="true"></span>
                             <span>INDEPENDENT WATERPROOFING CONSULTANTS</span>
                         </div>
-                        <h1 class="cpi-hero-title mb-5">Waterproofing Expertise That Protects Structures for Generations.
+                        <h1 class="cpi-hero-title mb-5">Waterproofing Expertise That Protects Structures for
+                            Generations.
                         </h1>
                         <!-- <p class="cpi-hero-desc">
                             Specialised waterproofing consultancy, technical guidance and material selection for
@@ -77,7 +78,8 @@ ob_start();
                             <span class="cpi-eyebrow-line" aria-hidden="true"></span>
                             <span>ENGINEERING PRECISION</span>
                         </div>
-                        <h2 class="cpi-hero-title mb-5">The Right Waterproofing System Starts with the Right Expertise.</h2>
+                        <h2 class="cpi-hero-title mb-5">The Right Waterproofing System Starts with the Right Expertise.
+                        </h2>
                         <!-- <p class="cpi-hero-desc">
                             From design-stage specifications to material selection and site supervision, we help project
                             teams make informed engineering decisions.
@@ -247,14 +249,21 @@ ob_start();
                     Delhi, dedicated to protecting buildings and civil infrastructure from moisture-related
                     deterioration.
                 </p>
-                <p>
+                <!-- <p>
                     Unlike contractors or chemical vendors tied to specific product lines, CPI provides objective
                     engineering advice—combining polymer material science with practical structural detailing, tender
                     specifications, leakage diagnostics, and on-site quality verification.
-                </p>
+                </p> -->
+
+                <div class="cpi-about-animation">
+                    <img src="assets/images/about/cpi-services.webp"
+                        alt="Waterproofing, leakage investigation and crack repair" class="img-fluid w-100"
+                        loading="lazy">
+                </div>
+
 
                 <!-- Signature Lightweight SVG Animation: Water Droplets Meeting Protective Barrier -->
-                <div class="my-4 p-3 bg-light border rounded-2 d-flex align-items-center gap-3">
+                <!-- <div class="my-4 px-3 py-2 bg-light border rounded-2 d-flex align-items-center gap-3">
                     <svg class="cpi-waterproof-svg flex-shrink-0" width="96" height="64" viewBox="0 0 96 64" fill="none"
                         aria-hidden="true">
                         <g class="cpi-drop-1">
@@ -280,9 +289,9 @@ ob_start();
                         <strong class="d-block text-dark">Engineered Barrier Continuity</strong>
                         <span>Right Guidance. Right System. Lasting Protection.</span>
                     </div>
-                </div>
+                </div> -->
 
-                <ul class="cpi-check-list">
+                <!-- <ul class="cpi-check-list">
                     <li><i class="bi bi-check2-circle" aria-hidden="true"></i><span>Vendor-neutral waterproofing design
                             &amp; material selection</span></li>
                     <li><i class="bi bi-check2-circle" aria-hidden="true"></i><span>Design-stage drawing review &amp;
@@ -291,7 +300,7 @@ ob_start();
                             remedial engineering</span></li>
                     <li><i class="bi bi-check2-circle" aria-hidden="true"></i><span>Stage-wise site quality assessment
                             &amp; supervision</span></li>
-                </ul>
+                </ul> -->
 
                 <a href="about.php" class="cpi-btn cpi-btn-primary">
                     <span>Discover Our Story</span>
@@ -309,7 +318,7 @@ ob_start();
      ========================================================================= -->
 <section class="cpi-section cpi-section-light">
     <div class="container-xxl">
-        <div class="row mb-4 align-items-end">
+        <div class="row mb-4 align-items-center">
             <div class="col-lg-7">
                 <div class="cpi-eyebrow">
                     <span class="cpi-eyebrow-line" aria-hidden="true"></span>
@@ -326,24 +335,27 @@ ob_start();
         <div class="cpi-pillars-wrap" id="cpiPillars">
             <?php foreach ($corePillars as $idx => $pillar): ?>
                 <article class="cpi-pillar-panel <?= $idx === 0 ? 'is-active' : '' ?>" tabindex="0">
-                    <div class="cpi-pillar-bg" style="background-image: url('<?= e($pillar['image']) ?>');"
-                        aria-hidden="true"></div>
-                    <div class="position-relative">
-                        <div class="cpi-pillar-num"><?= e($pillar['number']) ?></div>
-                        <h3><?= e($pillar['title']) ?></h3>
-                        <div class="cpi-pillar-sub"><?= e($pillar['subtitle']) ?></div>
-                        <p class="text-white-50 mb-0"><?= e($pillar['description']) ?></p>
-                        <ul class="cpi-pillar-points">
-                            <?php foreach ($pillar['points'] as $pt): ?>
-                                <li><?= e($pt) ?></li>
-                            <?php endforeach; ?>
-                        </ul>
+                    <div class="cpi-pillar-media">
+                        <img src="<?= e($pillar['image']) ?>" alt="<?= e($pillar['title']) ?>" width="800" height="500" loading="lazy">
+                        <span class="cpi-pillar-num"><?= e($pillar['number']) ?></span>
                     </div>
-                    <div class="position-relative pt-2">
-                        <a href="<?= e($pillar['link']) ?>" class="cpi-btn-link text-info">
-                            <span><?= e($pillar['cta']) ?></span>
-                            <i class="bi bi-arrow-right" aria-hidden="true"></i>
-                        </a>
+                    <div class="cpi-pillar-content">
+                        <div>
+                            <h3><?= e($pillar['title']) ?></h3>
+                            <div class="cpi-pillar-sub"><?= e($pillar['subtitle']) ?></div>
+                            <p class="cpi-pillar-desc"><?= e($pillar['description']) ?></p>
+                            <!-- <ul class="cpi-pillar-points">
+                                <?php //foreach ($pillar['points'] as $pt): ?>
+                                    <li><? //= e($pt) ?></li>
+                                <?php //endforeach; ?>
+                            </ul> -->
+                        </div>
+                        <div class="cpi-pillar-footer">
+                            <a href="<?= e($pillar['link']) ?>" class="cpi-pillar-cta">
+                                <span><?= e($pillar['cta']) ?></span>
+                                <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
                     </div>
                 </article>
             <?php endforeach; ?>
@@ -373,7 +385,9 @@ ob_start();
         </div>
 
         <div class="row g-4">
-            <?php foreach (array_slice($featuredServices, 0, 6) as $svc): ?>
+            <?php foreach (array_slice($featuredServices, 0, 6) as $sIdx => $svc):
+                $isLeadCard = $sIdx < 2;
+            ?>
                 <div class="col-md-6 col-lg-4">
                     <article class="cpi-service-card">
                         <div class="cpi-service-media">
@@ -383,11 +397,18 @@ ob_start();
                         </div>
                         <div class="cpi-service-body">
                             <div class="cpi-service-icon"><i class="bi <?= e($svc['icon']) ?>" aria-hidden="true"></i></div>
-                            <h3><?= e($svc['title']) ?></h3>
-                            <p><?= e($svc['summary']) ?></p>
-                            <a href="service-details.php?slug=<?= e($svc['slug']) ?>" class="cpi-btn-link mt-auto">
+                            <h3 class="mb-3 mt-1"><?= e($svc['title']) ?></h3>
+                            <p class="d-none"><?= e($svc['summary']) ?></p>
+                            <?php if ($isLeadCard && !empty($svc['applications'])): ?>
+                                <div class="cpi-service-tags d-none ">
+                                    <?php foreach (array_slice($svc['applications'], 0, 3) as $appTag): ?>
+                                        <span><?= e($appTag) ?></span>
+                                    <?php endforeach; ?>
+                                </div>
+                            <?php endif; ?>
+                            <a href="service-details.php?slug=<?= e($svc['slug']) ?>" class="cpi-service-cta mt-auto">
                                 <span>Explore Service</span>
-                                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                                <span class="cpi-service-cta-arrow" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
                             </a>
                         </div>
                     </article>
@@ -417,7 +438,7 @@ ob_start();
         </div>
 
         <div class="row g-4 align-items-center">
-            <div class="col-lg-7">
+            <div class="col-lg-6">
                 <div class="cpi-building-stage">
                     <div class="cpi-building-svg-wrap">
                         <!-- Conceptual Architectural Cross-Section SVG -->

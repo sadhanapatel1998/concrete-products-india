@@ -1,8 +1,8 @@
 /* ==========================================================================
    Concrete Products India (CPI) — Core Design System & Stylesheet
    ========================================================================== */
-@import url('https://fonts.cdnfonts.com/css/telegraf');
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap');
+@import url("https://fonts.cdnfonts.com/css/telegraf");
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap");
 :root {
   --cpi-primary: #194a78;
   --cpi-secondary: #25586a;
@@ -12,10 +12,10 @@
   --cpi-light: #f3f7fb;
   --cpi-white: #ffffff;
   --cpi-heading: #142538;
-  --cpi-text: #596879;
+  --cpi-text: #333;
   --cpi-border: #dde6ef;
-    --cpi-font-heading: 'Telegraf', sans-serif;
-    --cpi-font-body: 'DM Sans', sans-serif;
+  --cpi-font-heading: "Telegraf", sans-serif;
+  --cpi-font-body: "DM Sans", sans-serif;
 
   --cpi-radius-sm: 4px;
   --cpi-radius-md: 8px;
@@ -65,7 +65,7 @@ h6,
 }
 
 .cpi-lead {
-  font-size: clamp(1.05rem, 1rem + 0.25vw, 1.2rem);
+  font-size: clamp(1.05rem, 1rem + 0.25vw, 1.1rem);
   line-height: 1.65;
   color: var(--cpi-text);
   max-width: 65ch;
@@ -91,7 +91,7 @@ img {
 }
 
 .cpi-section {
-  padding: clamp(4.25rem, 3.2rem + 3.5vw, 6.75rem) 0;
+  padding: clamp(4.25rem, 3.2rem + 0.5vw, 6.75rem) 0;
   position: relative;
 }
 
@@ -180,7 +180,7 @@ img {
   display: inline-flex;
   align-items: center;
   gap: 0.65rem;
-  padding:0.62rem 1.5rem;
+  padding: 0.62rem 1.5rem;
   font-family: var(--cpi-font-heading);
   font-size: clamp(0.82rem, 1vw, 1rem);
   font-weight: 700;
@@ -358,12 +358,12 @@ img {
   display: flex;
   align-items: center;
   justify-content: space-between;
-    height: 87px;
+  height: 87px;
   transition: height var(--cpi-transition);
 }
 
 .cpi-header.is-scrolled .cpi-header-upper-inner {
-    height: 80px;
+  height: 80px;
 }
 
 .cpi-brand {
@@ -374,14 +374,14 @@ img {
 }
 
 .cpi-brand-logo {
-      max-height: 75px;
+  max-height: 75px;
   width: auto;
   object-fit: contain;
   transition: max-height var(--cpi-transition);
 }
 
 .cpi-header.is-scrolled .cpi-brand-logo {
-    max-height: 62px;
+  max-height: 62px;
 }
 
 .cpi-brand-divider {
@@ -404,28 +404,58 @@ img {
 }
 
 .cpi-header-info-icon {
-     width: 48px;
-    height: 48px;
+  width: 45px;
+  height: 45px;
   border-radius: 50%;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-    font-size: 1.5rem;
+  font-size: 1.4rem;
   flex-shrink: 0;
 }
 
-.cpi-header-info-icon i{
-    padding-top: 2px;
+.cpi-header-info-icon i {
+  padding-top: 2px;
 }
 
 .cpi-header-info-icon.is-cyan {
-  color: var(--cpi-accent);
-  background: rgba(0, 163, 206, 0.08);
+  color: #0594bf;
+  background: rgb(202 243 253);
+  border: 1px solid #0594bf;
+  transition: all 0.4s ease;
+}
+
+.cpi-header-info-icon.is-cyan:hover {
+  color: #fff;
+  background: #0594bf;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(5, 148, 191, 0.3);
+}
+
+.cpi-header-info-icon.is-cyan:hover svg,
+.cpi-header-info-icon.is-cyan:hover i {
+  animation: iconShake 0.5s ease-in-out;
+}
+
+@keyframes iconShake {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-15deg);
+  }
+  50% {
+    transform: rotate(15deg);
+  }
+  75% {
+    transform: rotate(-10deg);
+  }
 }
 
 .cpi-header-info-icon.is-blue {
-  color: var(--cpi-primary);
-  background: rgba(25, 74, 120, 0.08);
+  color: #0594bf;
+  background: rgb(202 243 253);
+  border: 1px solid #0594bf;
 }
 
 .cpi-header-info-text {
@@ -435,15 +465,15 @@ img {
 }
 
 .cpi-header-info-label {
-    font-size: 0.85rem;
-    color: var(--cpi-text);
+  font-size: 0.85rem;
+  color: var(--cpi-text);
   font-weight: 500;
 }
 
 .cpi-header-info-value {
   font-family: var(--cpi-font-heading);
-    font-size: 1rem;
-    font-weight: 700;
+  font-size: 1rem;
+  font-weight: 700;
   color: var(--cpi-navy);
 }
 
@@ -466,7 +496,7 @@ img {
 
 .cpi-nav {
   width: 100%;
-    padding: 0px 50px;
+  padding: 0px 50px;
 }
 
 .cpi-nav-list {
@@ -489,8 +519,8 @@ img {
   gap: 0.35rem;
   padding: 0.9rem 0.35rem;
   /* font-family: var(--cpi-font-heading); */
-     font-size: clamp(0.82rem, 1.1vw, 1rem);
-    font-weight: 500;
+  font-size: clamp(0.82rem, 1.1vw, 1rem);
+  font-weight: 500;
   color: rgba(255, 255, 255, 0.92);
   white-space: nowrap;
   position: relative;
@@ -538,17 +568,20 @@ img {
 /* Custom Mega Menu */
 .cpi-mega-menu {
   position: absolute;
-  left: 0;
-  right: 0;
+  left: 50%;
+  width: min(1120px, calc(100% - 2rem));
   top: 100%;
   background: var(--cpi-white);
   border-top: 2px solid var(--cpi-accent);
   border-bottom: 1px solid var(--cpi-border);
+  border-left: 1px solid var(--cpi-border);
+  border-right: 1px solid var(--cpi-border);
+  border-radius: 0 0 var(--cpi-radius-md) var(--cpi-radius-md);
   box-shadow: 0 24px 52px rgba(7, 28, 50, 0.12);
-  padding: 1.75rem 2rem;
+  padding: 1.5rem 1.75rem;
   opacity: 0;
   visibility: hidden;
-  transform: translateY(10px);
+  transform: translate(-50%, 10px);
   transition:
     opacity 0.24s ease,
     transform 0.24s ease,
@@ -561,13 +594,13 @@ img {
 .cpi-nav-item.has-mega.is-open .cpi-mega-menu {
   opacity: 1;
   visibility: visible;
-  transform: translateY(0);
+  transform: translate(-50%, 0);
 }
 
 .cpi-mega-grid {
   display: grid;
-  grid-template-columns: 1fr 310px;
-  gap: 2rem;
+  grid-template-columns: 1fr 280px;
+  gap: 1.5rem;
   align-items: stretch;
 }
 
@@ -588,7 +621,7 @@ img {
 
 .cpi-mega-item {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 0.75rem;
   padding: 0.55rem 0.75rem;
   border-radius: var(--cpi-radius-sm);
@@ -698,7 +731,7 @@ img {
 }
 
 .cpi-offcanvas-brand img {
-    width: 95px;
+  width: 95px;
   background: var(--cpi-white);
   padding: 4px 10px;
   border-radius: var(--cpi-radius-sm);
@@ -936,7 +969,10 @@ img {
 
 .cpi-credibility-box {
   background-color: var(--cpi-white);
-  background-image: radial-gradient(rgba(25, 74, 120, 0.06) 1px, transparent 1px);
+  background-image: radial-gradient(
+    rgba(25, 74, 120, 0.06) 1px,
+    transparent 1px
+  );
   background-size: 18px 18px;
   border: 1px solid var(--cpi-border);
   border-top: 3px solid var(--cpi-accent);
@@ -964,7 +1000,7 @@ img {
   .cpi-cred-grid > [class*="col-"]:nth-child(2n) {
     border-right: none;
   }
-  .cpi-cred-grid > [class*="col-"]:nth-last-child(-n+2) {
+  .cpi-cred-grid > [class*="col-"]:nth-last-child(-n + 2) {
     border-bottom: none;
   }
 }
@@ -990,7 +1026,7 @@ img {
 }
 
 .cpi-cred-item::after {
-  content: '';
+  content: "";
   position: absolute;
   left: 1.5rem;
   right: 1.5rem;
@@ -1011,23 +1047,23 @@ img {
 }
 
 .cpi-cred-icon {
-    width: 50px;
-    height: 50px;
-    flex-shrink: 0;
-    border-radius: 4px 0 4px 4px;
-    clip-path: polygon(0 0, calc(100% - 9px) 0, 100% 9px, 100% 100%, 0 100%);
-    background: #009cc6;
-    color: #ffffff;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1.5rem;
-    transition: all var(--cpi-transition);
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+  border-radius: 4px 0 4px 4px;
+  clip-path: polygon(0 0, calc(100% - 9px) 0, 100% 9px, 100% 100%, 0 100%);
+  background: #009cc6;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  transition: all var(--cpi-transition);
 }
 
 .cpi-cred-item:hover .cpi-cred-icon {
-  background: #0D4C8A;
-    color: #ffffff;
+  background: #0d4c8a;
+  color: #ffffff;
   transform: translateY(-2px);
 }
 
@@ -1065,7 +1101,7 @@ img {
 .cpi-about-img-sub {
   position: absolute;
   right: -1rem;
-  bottom: 0;
+  bottom: -16px;
   width: 52%;
   border-radius: var(--cpi-radius-md);
   overflow: hidden;
@@ -1127,82 +1163,105 @@ img {
 .cpi-pillars-wrap {
   display: flex;
   gap: 1.25rem;
-  min-height: 440px;
+  align-items: stretch;
 }
 
 .cpi-pillar-panel {
   flex: 1;
   position: relative;
-  border-radius: var(--cpi-radius-md);
+  border-radius: 6px 0 6px 6px;
+  clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 0 100%);
   overflow: hidden;
   background: var(--cpi-navy);
   color: var(--cpi-white);
-  padding: 2.25rem;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
   transition:
-    flex 0.5s cubic-bezier(0.22, 1, 0.36, 1),
-    border-color 0.3s ease;
-  border: 1px solid rgba(255, 255, 255, 0.1);
+    flex 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.3s ease;
   cursor: pointer;
 }
 
 .cpi-pillar-panel.is-active,
 .cpi-pillar-panel:hover {
-  flex: 1.65;
-  border-color: var(--cpi-accent);
+  flex: 1.38;
+  box-shadow: 0 20px 40px rgba(4, 19, 34, 0.22);
 }
 
-.cpi-pillar-bg {
-  position: absolute;
-  inset: 0;
-  background-size: cover;
-  background-position: center;
-  opacity: 0.16;
-  transition:
-    opacity 0.45s ease,
-    transform 0.6s ease;
+.cpi-pillar-media {
+  position: relative;
+    height: 230px;
+  overflow: hidden;
+  border-bottom: 3px solid var(--cpi-accent);
+  flex-shrink: 0;
 }
 
-.cpi-pillar-panel.is-active .cpi-pillar-bg,
-.cpi-pillar-panel:hover .cpi-pillar-bg {
-  opacity: 0.28;
-  transform: scale(1.04);
+.cpi-pillar-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cpi-pillar-panel.is-active .cpi-pillar-media img,
+.cpi-pillar-panel:hover .cpi-pillar-media img {
+  transform: scale(1.06);
 }
 
 .cpi-pillar-num {
+  position: absolute;
+  left: 1rem;
+  bottom: 0.85rem;
+  background: rgba(7, 28, 50, 0.92);
+  color: var(--cpi-accent);
   font-family: var(--cpi-font-heading);
-  font-size: 3rem;
+  font-size: 0.95rem;
   font-weight: 800;
-  color: rgba(0, 163, 206, 0.38);
-  line-height: 1;
+  letter-spacing: 0.08em;
+  padding: 0.35rem 0.75rem;
+  border-left: 3px solid var(--cpi-accent);
+  border-radius: 3px;
+}
+
+.cpi-pillar-content {
+  padding: 1.5rem 1.65rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
 }
 
 .cpi-pillar-panel h3 {
   color: var(--cpi-white);
-  font-size: 1.55rem;
-  margin: 0.75rem 0 0.35rem;
+  font-size: 1.32rem;
+  margin: 0 0 0.25rem;
 }
 
 .cpi-pillar-sub {
   color: var(--cpi-accent);
-  font-size: 0.88rem;
+  font-size: 0.84rem;
   font-weight: 600;
-  margin-bottom: 1rem;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.75rem;
+}
+
+.cpi-pillar-desc {
+  font-size: 1rem;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.84);
 }
 
 .cpi-pillar-points {
   list-style: none;
   padding: 0;
-  margin: 1rem 0 1.25rem;
-  font-size: 0.9rem;
-  color: rgba(255, 255, 255, 0.85);
+  margin: 0.9rem 0 1rem;
+  font-size: 0.86rem;
+  color: rgba(255, 255, 255, 0.92);
 }
 
 .cpi-pillar-points li {
   margin-bottom: 0.35rem;
-  padding-left: 1.1rem;
+  padding-left: 1.15rem;
   position: relative;
 }
 
@@ -1216,13 +1275,41 @@ img {
   background: var(--cpi-accent);
 }
 
+.cpi-pillar-footer {
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.cpi-pillar-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--cpi-font-heading);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--cpi-accent);
+}
+
+.cpi-pillar-cta i {
+  transition: transform var(--cpi-transition);
+}
+
+.cpi-pillar-cta:hover {
+  color: var(--cpi-white);
+}
+
+.cpi-pillar-cta:hover i {
+  transform: translate(3px, -3px);
+}
+
 /* ==========================================================================
    SECTION 05 — CONSULTANCY SERVICES (Editorial Staggered Grid)
    ========================================================================== */
 .cpi-service-card {
-  background: var(--cpi-white);
+  background: linear-gradient(180deg, #ffffff 0%, #eef4fa 100%);
   border: 1px solid var(--cpi-border);
-  border-radius: var(--cpi-radius-md);
+  border-radius: 6px 0 6px 6px;
+  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%);
   overflow: hidden;
   height: 100%;
   display: flex;
@@ -1232,6 +1319,7 @@ img {
     transform var(--cpi-transition),
     box-shadow var(--cpi-transition),
     border-color var(--cpi-transition);
+    
 }
 
 .cpi-service-card::after {
@@ -1250,7 +1338,8 @@ img {
 .cpi-service-card:hover {
   transform: translateY(-5px);
   box-shadow: var(--cpi-shadow-card);
-  border-color: rgba(0, 163, 206, 0.45);
+  border-top-color: var(--cpi-accent);
+  border-color: rgba(0, 163, 206, 0.5);
 }
 
 .cpi-service-card:hover::after {
@@ -1259,9 +1348,15 @@ img {
 
 .cpi-service-media {
   position: relative;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 16 / 10;
   overflow: hidden;
-  background: var(--cpi-light);
+  background: var(--cpi-navy);
+  flex-shrink: 0;
+  transition: border-color var(--cpi-transition);
+}
+
+.cpi-service-card:hover .cpi-service-media {
+  border-color: var(--cpi-accent);
 }
 
 .cpi-service-media img {
@@ -1272,43 +1367,157 @@ img {
 }
 
 .cpi-service-card:hover .cpi-service-media img {
-  transform: scale(1.05);
+  transform: scale(1.06);
 }
 
 .cpi-service-num {
   position: absolute;
-  top: 0.9rem;
-  left: 0.9rem;
-  background: var(--cpi-navy);
+  top: 0.85rem;
+  left: 0.85rem;
+  background: rgba(7, 28, 50, 0.92);
   color: var(--cpi-accent);
   font-family: var(--cpi-font-heading);
   font-weight: 800;
-  font-size: 0.8rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
   padding: 0.25rem 0.6rem;
-  border-radius: var(--cpi-radius-sm);
+  border-left: 2.5px solid var(--cpi-accent);
+  border-radius: 3px;
 }
 
 .cpi-service-body {
-  padding: 1.5rem;
+  padding: 1.3rem 1.35rem 1.25rem;
   display: flex;
   flex-direction: column;
   flex: 1;
+  position: relative;
 }
 
 .cpi-service-icon {
-  color: var(--cpi-primary);
-  font-size: 1.45rem;
-  margin-bottom: 0.65rem;
+  width: 42px;
+  height: 42px;
+  border-radius: 4px 0 4px 4px;
+  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 0 100%);
+    background: #caf3fd;
+    color: #0787a9;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  margin-bottom: 0.8rem;
+  transition: all var(--cpi-transition);
+}
+
+.cpi-service-card:hover .cpi-service-icon {
+  background: #0d4c8a;
+  color: var(--cpi-accent);
 }
 
 .cpi-service-body h3 {
-  font-size: 1.2rem;
-  margin-bottom: 0.6rem;
+      font-size: 1.3rem;
+  margin-bottom: 0.45rem;
 }
 
 .cpi-service-body p {
-  font-size: 0.93rem;
+  font-size: 1rem;
+  line-height: 1.55;
+  margin-bottom: 1rem;
   flex: 1;
+}
+
+.cpi-service-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.cpi-service-tags span {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--cpi-primary);
+  background: rgba(25, 74, 120, 0.08);
+  border: 1px solid rgba(25, 74, 120, 0.16);
+  padding: 0.2rem 0.55rem;
+  border-radius: 3px;
+}
+
+.cpi-service-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--cpi-border);
+  font-family: var(--cpi-font-heading);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--cpi-primary);
+}
+
+.cpi-service-cta-arrow {
+  width: 28px;
+  height: 28px;
+  border-radius: 3px;
+  background: rgba(25, 74, 120, 0.08);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  transition: all var(--cpi-transition);
+}
+
+.cpi-service-card:hover .cpi-service-cta {
+  color: var(--cpi-navy);
+}
+
+.cpi-service-card:hover .cpi-service-cta-arrow {
+  background: var(--cpi-accent);
+  color: var(--cpi-deep);
+  transform: translate(2px, -2px);
+}
+
+@media (min-width: 992px) {
+  .cpi-service-card--featured {
+    flex-direction: row;
+    align-items: stretch;
+  }
+  .cpi-service-card--featured .cpi-service-media {
+    width: 60%;
+    aspect-ratio: auto;
+    min-height: 245px;
+    border-bottom: none;
+  }
+  .cpi-service-card--featured:hover .cpi-service-media {
+    border-right-color: var(--cpi-accent);
+  }
+  .cpi-service-card--featured .cpi-service-body {
+    width: 56%;
+    padding: 1.5rem 1.6rem;
+  }
+  .cpi-service-card--featured .cpi-service-body h3 {
+    font-size: 1.24rem;
+  }
+}
+
+/* Dark Architectural Consultancy Services Canvas with Refined Light Cards */
+.cpi-services-dark {
+  background: radial-gradient(
+    circle at 82% 18%,
+    rgba(0, 163, 206, 0.14) 0%,
+    rgba(7, 28, 50, 0.98) 52%,
+    var(--cpi-deep) 100%
+  );
+}
+
+.cpi-services-dark .cpi-service-card {
+  background: linear-gradient(180deg, #ffffff 0%, #eef4fa 100%);
+  border-color: rgba(255, 255, 255, 0.16);
+  box-shadow: 0 16px 36px rgba(4, 19, 34, 0.32);
+}
+
+.cpi-services-dark .cpi-service-card:hover {
+  border-color: var(--cpi-accent);
+  box-shadow: 0 24px 48px rgba(0, 163, 206, 0.22);
 }
 
 /* ==========================================================================
@@ -2120,4 +2329,15 @@ img {
   stroke: var(--cpi-accent);
   stroke-dasharray: 125.66;
   stroke-dashoffset: 125.66;
+}
+.cpi-about-animation {
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #dce6ef;
+    margin: 24px 0;
+}
+
+.cpi-about-animation img {
+    display: block;
+    height: auto;
 }

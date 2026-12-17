@@ -36,7 +36,7 @@ $activePage = $activePage ?? '';
                     <span class="cpi-header-vsep" aria-hidden="true"></span>
 
                     <a href="<?= e(formatTelHref($siteConfig['mobile_href'] ?? $siteConfig['phone_href'])) ?>" class="cpi-header-info-item cpi-header-info-link">
-                        <span class="cpi-header-info-icon is-blue" aria-hidden="true">
+                        <span class="cpi-header-info-icon is-cyan" aria-hidden="true">
                             <i class="bi bi-telephone"></i>
                         </span>
                         <div class="cpi-header-info-text">
@@ -114,7 +114,6 @@ $activePage = $activePage ?? '';
                                                             <span class="cpi-mega-icon"><i class="bi <?= e($svc['icon']) ?>" aria-hidden="true"></i></span>
                                                             <span class="cpi-mega-text">
                                                                 <strong><?= e($svc['title']) ?></strong>
-                                                                <small><?= e(mb_strimwidth($svc['summary'], 0, 62, '…')) ?></small>
                                                             </span>
                                                         </a>
                                                     </div>
@@ -150,7 +149,7 @@ $activePage = $activePage ?? '';
                                                             <span class="cpi-mega-num"><?= e($sys['number']) ?></span>
                                                             <span class="cpi-mega-text">
                                                                 <strong><?= e($sys['title']) ?></strong>
-                                                                <small><?= e($sys['category']) ?></small>
+                                                                <!-- <small> //e($sys['category'])</small> -->
                                                             </span>
                                                         </a>
                                                     </div>

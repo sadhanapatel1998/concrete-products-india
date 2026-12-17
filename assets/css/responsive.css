@@ -63,7 +63,7 @@
     .cpi-pillar-panel.is-active,
     .cpi-pillar-panel:hover {
         flex: none;
-        padding: 1.65rem;
+        padding: 0;
     }
     .cpi-why-visual {
         position: static;
