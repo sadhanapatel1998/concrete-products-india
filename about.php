@@ -81,26 +81,38 @@ require __DIR__ . '/includes/page-banner.php';
         <div class="text-center mx-auto mb-5" style="max-width: 700px;">
             <div class="cpi-eyebrow justify-content-center">
                 <span class="cpi-eyebrow-line" aria-hidden="true"></span>
-                <span>CONSULTANCY APPROACH</span>
+                <span>CONSULTANCY DIVISIONS</span>
             </div>
             <h2 class="cpi-section-title">How We Deliver Engineering Value</h2>
         </div>
-        <div class="row g-4">
-            <?php foreach ($corePillars as $pillar): ?>
+        <div class="row g-4 mb-5">
+            <?php foreach ($consultancyDivisions as $dIdx => $div): ?>
                 <div class="col-lg-4">
                     <div class="p-4 border rounded-2 h-100 bg-white">
-                        <span class="cpi-eyebrow-sm"><?= e($pillar['number']) ?></span>
-                        <h3 class="h4 mt-2"><?= e($pillar['title']) ?></h3>
-                        <p class="small text-primary fw-semibold"><?= e($pillar['subtitle']) ?></p>
-                        <p><?= e($pillar['description']) ?></p>
-                        <ul class="cpi-check-list mb-0">
-                            <?php foreach ($pillar['points'] as $pt): ?>
-                                <li><i class="bi bi-check2" aria-hidden="true"></i><span><?= e($pt) ?></span></li>
-                            <?php endforeach; ?>
-                        </ul>
+                        <span class="cpi-eyebrow-sm">0<?= $dIdx + 1 ?></span>
+                        <h3 class="h4 mt-2"><?= e($div['title']) ?></h3>
+                        <p class="mb-0"><?= e($div['desc']) ?></p>
                     </div>
                 </div>
             <?php endforeach; ?>
+        </div>
+
+        <div class="p-4 p-lg-5 bg-light border rounded-2">
+            <div class="cpi-eyebrow">
+                <span class="cpi-eyebrow-line" aria-hidden="true"></span>
+                <span>SCOPE OF ENGAGEMENT</span>
+            </div>
+            <h3 class="h3 mb-4">Our Responsibilities as a Waterproofing &amp; Structural Rehabilitation Consultant</h3>
+            <div class="row g-3">
+                <?php foreach ($consultantResponsibilities as $resp): ?>
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-start gap-2">
+                            <i class="bi bi-check2-circle text-primary mt-1 flex-shrink-0" aria-hidden="true"></i>
+                            <span class="small text-dark"><?= e($resp) ?></span>
+                        </div>
+                    </div>
+                <?php endforeach; ?>
+            </div>
         </div>
     </div>
 </section>

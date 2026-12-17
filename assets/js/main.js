@@ -70,6 +70,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const hotspotMap = Object.fromEntries(window.CPI_HOTSPOTS.map((h) => [h.id, h]));
         const hsButtons = document.querySelectorAll('[data-hotspot-id]');
         const hsCode = document.getElementById('hsCode');
+        const hsImage = document.getElementById('hsImage');
         const hsTitle = document.getElementById('hsTitle');
         const hsSummary = document.getElementById('hsSummary');
         const hsRisks = document.getElementById('hsRisks');
@@ -89,34 +90,55 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
             });
 
+            document.querySelectorAll('[data-env-item]').forEach((item) => {
+                item.classList.toggle('is-open', item.getAttribute('data-env-item') === id);
+            });
+
             if (hsCode) hsCode.textContent = data.code;
+            if (hsImage && data.image) {
+                hsImage.src = data.image;
+                hsImage.alt = data.label;
+            }
             if (hsTitle) hsTitle.textContent = data.label;
             if (hsSummary) hsSummary.textContent = data.summary;
             if (hsRisks) hsRisks.textContent = data.risks;
             if (hsSystems) hsSystems.textContent = data.systems;
             if (hsLink) hsLink.setAttribute('href', `service-details.php?slug=${encodeURIComponent(data.service_slug)}`);
             if (hsCta) hsCta.textContent = data.service_cta;
+            if (hsProjectLink && data.project_slug) {
+                hsProjectLink.setAttribute('href', `project-details.php?slug=${encodeURIComponent(data.project_slug)}`);
+            }
+            if (hsProjectName && data.project_name) hsProjectName.textContent = data.project_name;
+            if (hsSystemLink && data.system_slug) {
+                hsSystemLink.setAttribute('href', `system-details.php?slug=${encodeURIComponent(data.system_slug)}`);
+            }
+            if (hsSystemLabel && data.system_label) hsSystemLabel.textContent = data.system_label;
         };
 
         hsButtons.forEach((btn) => {
             btn.addEventListener('click', () => selectHotspot(btn.getAttribute('data-hotspot-id')));
+            btn.addEventListener('mouseenter', () => {
+                if (window.innerWidth >= 992) {
+                    selectHotspot(btn.getAttribute('data-hotspot-id'));
+                }
+            });
         });
     }
 
-    // 5. Why Choose Us Interactive List
-    const whyItems = document.querySelectorAll('#cpiWhyList .cpi-why-item');
-    const whyPreviewImg = document.getElementById('cpiWhyPreviewImg');
-    whyItems.forEach((btn) => {
-        btn.addEventListener('click', () => {
-            whyItems.forEach((b) => {
-                b.classList.remove('is-active');
-                b.setAttribute('aria-expanded', 'false');
+    // 5. Why Choose Us Chamfered Accordion
+    const advItems = document.querySelectorAll('#cpiWhyAccordion .cpi-adv-item');
+    advItems.forEach((item) => {
+        const trigger = item.querySelector('.cpi-adv-trigger');
+        if (!trigger) return;
+        trigger.addEventListener('click', () => {
+            const wasActive = item.classList.contains('is-active');
+            advItems.forEach((el) => {
+                el.classList.remove('is-active');
+                el.querySelector('.cpi-adv-trigger')?.setAttribute('aria-expanded', 'false');
             });
-            btn.classList.add('is-active');
-            btn.setAttribute('aria-expanded', 'true');
-            const img = btn.getAttribute('data-why-image');
-            if (whyPreviewImg && img) {
-                whyPreviewImg.src = img;
+            if (!wasActive) {
+                item.classList.add('is-active');
+                trigger.setAttribute('aria-expanded', 'true');
             }
         });
     });

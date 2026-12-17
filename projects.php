@@ -22,7 +22,7 @@ require __DIR__ . '/includes/page-banner.php';
 <section class="cpi-section">
     <div class="container-xxl">
         <div class="alert alert-light border-start border-4 border-info small mb-4">
-            <strong>Case Study Verification Status:</strong> Projects listed below are referenced from the supplied brief and remain in <em>Draft — Pending Approval</em> status until CPI's exact role, scope, and approved project photography are confirmed by the client.
+            <strong>Documented Consultancy Portfolio:</strong> Case studies below reflect CPI's documented waterproofing consultancy, specification design, BOQ preparation, and supervision assignments across government, institutional, and private developments.
         </div>
 
         <!-- Category Filters -->
@@ -59,6 +59,43 @@ require __DIR__ . '/includes/page-banner.php';
                     </article>
                 </div>
             <?php endforeach; ?>
+        </div>
+    </div>
+</section>
+
+<!-- 20-Project Prestigious Government & Institutional Specification/BOQ Portfolio -->
+<section class="cpi-section cpi-section-light">
+    <div class="container-xxl">
+        <div class="row mb-4">
+            <div class="col-lg-8">
+                <div class="cpi-eyebrow">
+                    <span class="cpi-eyebrow-line" aria-hidden="true"></span>
+                    <span>SPECIFICATION &amp; BOQ ADVISORY</span>
+                </div>
+                <h2 class="cpi-section-title mb-2">Prestigious Government &amp; Institutional Projects</h2>
+                <p class="mb-0">Projects where Mr. Pankaj Mathur acted as Waterproofing Consultant in finalising technical specifications and BOQs.</p>
+            </div>
+        </div>
+
+        <div class="table-responsive bg-white border rounded-2 shadow-sm">
+            <table class="table table-hover align-middle mb-0">
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col" style="width: 72px;">Sr. No.</th>
+                        <th scope="col">Project Name</th>
+                        <th scope="col">Type of Waterproofing / Scope</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <?php foreach ($govtBoqPortfolio as $row): ?>
+                        <tr>
+                            <td class="fw-bold text-primary"><?= sprintf('%02d', (int)$row['sr']) ?></td>
+                            <td class="fw-semibold text-dark"><?= e($row['project']) ?></td>
+                            <td><?= e($row['scope']) ?></td>
+                        </tr>
+                    <?php endforeach; ?>
+                </tbody>
+            </table>
         </div>
     </div>
 </section>

@@ -423,107 +423,127 @@ ob_start();
      ========================================================================= -->
 <section class="cpi-section cpi-section-light" id="building-applications">
     <div class="container-xxl">
-        <div class="row mb-5">
-            <div class="col-lg-8">
+        <div class="row mb-4 align-items-end g-3">
+            <div class="col-lg-7">
                 <div class="cpi-eyebrow">
                     <span class="cpi-eyebrow-line" aria-hidden="true"></span>
                     <span>STRUCTURAL ENVELOPE COVERAGE</span>
                 </div>
-                <h2 class="cpi-section-title">Protection Across Every Part of Your Structure</h2>
-                <p class="cpi-lead mb-0">
-                    Select any structural zone on the conceptual building cross-section—or use the zone selector—to
-                    inspect typical moisture risks and waterproofing system considerations.
+                <h2 class="cpi-section-title mb-0">Protection Across Every Part of Your Structure</h2>
+            </div>
+            <div class="col-lg-5">
+                <p class="mb-0">
+                    Select any structural zone in the building elevation profile to inspect key moisture risks, system considerations, and CPI case studies.
                 </p>
             </div>
         </div>
 
-        <div class="row g-4 align-items-center">
-            <div class="col-lg-6">
-                <div class="cpi-building-stage">
-                    <div class="cpi-building-svg-wrap">
-                        <!-- Conceptual Architectural Cross-Section SVG -->
-                        <svg viewBox="0 0 800 540" class="w-100 h-auto d-block" role="img"
-                            aria-label="Conceptual architectural building cross-section showing waterproofing zones">
-                            <rect width="800" height="540" fill="#071C32" />
-                            <g stroke="#00A3CE" stroke-opacity="0.14" stroke-width="1">
-                                <path d="M0 90H800M0 180H800M0 270H800M0 360H800M0 450H800" />
-                                <path d="M160 0V540M320 0V540M480 0V540M640 0V540" />
-                            </g>
-                            <!-- Overhead Tank -->
-                            <rect x="495" y="38" width="95" height="44" fill="#194A78" stroke="#00A3CE"
-                                stroke-width="1.5" />
-                            <!-- Main Tower -->
-                            <rect x="250" y="82" width="320" height="190" fill="#0F2F50" stroke="#FFFFFF"
-                                stroke-opacity="0.45" stroke-width="2" />
-                            <line x1="250" y1="145" x2="570" y2="145" stroke="#FFFFFF" stroke-opacity="0.22" />
-                            <line x1="250" y1="208" x2="570" y2="208" stroke="#FFFFFF" stroke-opacity="0.22" />
-                            <!-- Expansion Joint Line -->
-                            <line x1="368" y1="82" x2="368" y2="395" stroke="#00A3CE" stroke-width="2"
-                                stroke-dasharray="5 4" />
-                            <!-- Landscaped Podium & Pool -->
-                            <rect x="110" y="252" width="580" height="32" fill="#25586A" stroke="#00A3CE"
-                                stroke-width="1.5" />
-                            <rect x="580" y="224" width="90" height="28" fill="#00A3CE" fill-opacity="0.38"
-                                stroke="#00A3CE" stroke-width="1.5" />
-                            <!-- Ground Line -->
-                            <line x1="40" y1="284" x2="760" y2="284" stroke="#00A3CE" stroke-width="2" />
-                            <!-- Parking Deck & Substructure Basement -->
-                            <rect x="125" y="284" width="550" height="175" fill="#0B223A" stroke="#FFFFFF"
-                                stroke-opacity="0.45" stroke-width="2" />
-                            <line x1="125" y1="365" x2="675" y2="365" stroke="#FFFFFF" stroke-opacity="0.22" />
-                            <!-- Retaining Walls & Raft -->
-                            <rect x="113" y="284" width="12" height="175" fill="#194A78" />
-                            <rect x="675" y="284" width="12" height="175" fill="#194A78" />
-                            <rect x="113" y="459" width="574" height="18" fill="#194A78" stroke="#00A3CE"
-                                stroke-width="1.5" />
-                        </svg>
-
+        <?php $firstSpot = $buildingHotspots[0]; ?>
+        <div class="cpi-env-card">
+            <div class="row g-0 align-items-stretch">
+                <!-- Left: Interactive Vertical Architectural Elevation Stack -->
+                <div class="col-lg-5 cpi-env-elevation">
+                    <div class="cpi-env-elev-head">
+                        <span>BUILDING ELEVATION PROFILE</span>
+                        <span class="text-info">TOP TO SUBSTRUCTURE</span>
+                    </div>
+                    <div class="cpi-env-stack" role="tablist" aria-label="Building Waterproofing Zones">
                         <?php foreach ($buildingHotspots as $idx => $spot): ?>
-                            <button type="button" class="cpi-hotspot-btn <?= $idx === 0 ? 'is-active' : '' ?>"
-                                style="left: <?= (int) $spot['x'] ?>%; top: <?= (int) $spot['y'] ?>%;"
-                                data-hotspot-id="<?= e($spot['id']) ?>" aria-label="Inspect <?= e($spot['label']) ?>">
-                                <span class="cpi-hotspot-dot"></span>
-                            </button>
+                            <div class="cpi-env-item <?= $idx === 0 ? 'is-open' : '' ?>" data-env-item="<?= e($spot['id']) ?>">
+                                <button type="button"
+                                    class="cpi-env-layer <?= $idx === 0 ? 'is-active' : '' ?> <?= $spot['id'] === 'podium' ? 'is-ground-line' : '' ?>"
+                                    data-hotspot-id="<?= e($spot['id']) ?>"
+                                    role="tab"
+                                    aria-selected="<?= $idx === 0 ? 'true' : 'false' ?>">
+                                    <span class="cpi-env-elev"><?= e($spot['code']) ?></span>
+                                    <span class="cpi-env-bar" aria-hidden="true"></span>
+                                    <span class="cpi-env-name">
+                                        <strong><?= e($spot['label']) ?></strong>
+                                    </span>
+                                    <i class="bi bi-chevron-right cpi-env-chev" aria-hidden="true"></i>
+                                </button>
+
+                                <!-- Mobile Inline Content Directly Below Tapped Topic -->
+                                <div class="cpi-env-mobile-body d-lg-none">
+                                    <div class="cpi-env-mobile-img">
+                                        <img src="<?= e($spot['image'] ?? 'assets/images/blogs/blog-engineering.jpg') ?>" alt="<?= e($spot['label']) ?>" width="800" height="450" loading="lazy">
+                                    </div>
+                                    <p class="small text-white-50 mb-3"><?= e($spot['summary']) ?></p>
+                                    <div class="cpi-env-mobile-spec mb-2">
+                                        <strong class="text-warning d-block small text-uppercase mb-1">Key Risk Factors</strong>
+                                        <p class="small text-white mb-0"><?= e($spot['risks']) ?></p>
+                                    </div>
+                                    <div class="cpi-env-mobile-spec mb-3">
+                                        <strong class="text-info d-block small text-uppercase mb-1">System Considerations</strong>
+                                        <p class="small text-white mb-0"><?= e($spot['systems']) ?></p>
+                                    </div>
+                                    <?php if (!empty($spot['project_slug'])): ?>
+                                        <div class="mb-3 small">
+                                            <span class="text-white-50 d-block">Reference Case Study:</span>
+                                            <a href="project-details.php?slug=<?= e($spot['project_slug']) ?>" class="text-info fw-semibold">
+                                                <?= e($spot['project_name'] ?? $spot['label']) ?> <i class="bi bi-arrow-up-right"></i>
+                                            </a>
+                                        </div>
+                                    <?php endif; ?>
+                                    <div class="d-flex flex-wrap gap-2">
+                                        <a href="service-details.php?slug=<?= e($spot['service_slug']) ?>" class="cpi-btn cpi-btn-accent cpi-btn-sm">
+                                            <span><?= e($spot['service_cta']) ?></span>
+                                            <span class="cpi-btn-arrow" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
                         <?php endforeach; ?>
                     </div>
-                    <p class="small text-white-50 mt-3 mb-0">
-                        *Conceptual architectural diagram for educational illustration only; not a construction drawing.
-                    </p>
                 </div>
-            </div>
 
-            <div class="col-lg-5">
-                <div class="cpi-hotspot-panel">
-                    <div class="cpi-hotspot-pills" role="tablist" aria-label="Building Waterproofing Zones">
-                        <?php foreach ($buildingHotspots as $idx => $spot): ?>
-                            <button type="button" class="cpi-hotspot-pill <?= $idx === 0 ? 'is-active' : '' ?>"
-                                data-hotspot-id="<?= e($spot['id']) ?>" role="tab"
-                                aria-selected="<?= $idx === 0 ? 'true' : 'false' ?>">
-                                <?= e($spot['label']) ?>
-                            </button>
-                        <?php endforeach; ?>
+                <!-- Right: Technical Zone Dossier (Desktop) -->
+                <div class="col-lg-7 cpi-env-dossier d-none d-lg-flex flex-column justify-content-between">
+                    <div id="cpiHotspotDetail">
+                        <div class="cpi-env-dossier-media mb-4">
+                            <img id="hsImage" src="<?= e($firstSpot['image'] ?? 'assets/images/blogs/blog-engineering.jpg') ?>" alt="<?= e($firstSpot['label']) ?>" width="800" height="450" loading="lazy">
+                            <span class="cpi-env-dossier-badge" id="hsCode"><?= e($firstSpot['code']) ?></span>
+                        </div>
+
+                        <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-2">
+                            <h3 class="mb-0" id="hsTitle"><?= e($firstSpot['label']) ?></h3>
+                            <span class="badge text-bg-light border text-primary">Zone Specification Focus</span>
+                        </div>
+                        <p class="mb-4" id="hsSummary"><?= e($firstSpot['summary']) ?></p>
+
+                        <div class="row g-3 mb-4">
+                            <div class="col-sm-6">
+                                <div class="cpi-spec-box is-risk h-100">
+                                    <strong class="cpi-spec-label"><i class="bi bi-exclamation-triangle me-1" aria-hidden="true"></i>Key Risk Factors</strong>
+                                    <p class="small mb-0" id="hsRisks"><?= e($firstSpot['risks']) ?></p>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="cpi-spec-box is-system h-100">
+                                    <strong class="cpi-spec-label"><i class="bi bi-shield-check me-1" aria-hidden="true"></i>System Considerations</strong>
+                                    <p class="small mb-0" id="hsSystems"><?= e($firstSpot['systems']) ?></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="cpi-hs-ref mb-4 d-none">
+                            <span class="cpi-hs-ref-label">CPI Reference Case Study</span>
+                            <a href="project-details.php?slug=<?= e($firstSpot['project_slug'] ?? 'delhi-secretariat') ?>" id="hsProjectLink" class="cpi-hs-ref-link">
+                                <span id="hsProjectName"><?= e($firstSpot['project_name'] ?? 'Delhi Secretariat (Level 9 Terrace)') ?></span>
+                                <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
                     </div>
 
-                    <?php $firstSpot = $buildingHotspots[0]; ?>
-                    <div id="cpiHotspotDetail">
-                        <span class="cpi-hotspot-meta" id="hsCode"><?= e($firstSpot['code']) ?></span>
-                        <h3 id="hsTitle" class="mb-2"><?= e($firstSpot['label']) ?></h3>
-                        <p id="hsSummary"><?= e($firstSpot['summary']) ?></p>
-
-                        <div class="mb-3">
-                            <strong class="d-block small text-uppercase text-primary mb-1">Key Risk Factors</strong>
-                            <p class="small mb-0" id="hsRisks"><?= e($firstSpot['risks']) ?></p>
-                        </div>
-                        <div class="mb-4">
-                            <strong class="d-block small text-uppercase text-primary mb-1">Typical System
-                                Considerations</strong>
-                            <p class="small mb-0" id="hsSystems"><?= e($firstSpot['systems']) ?></p>
-                        </div>
-
+                    <div class="pt-3 border-top d-flex flex-wrap align-items-center justify-content-between gap-3">
                         <a href="service-details.php?slug=<?= e($firstSpot['service_slug']) ?>" id="hsLink"
                             class="cpi-btn cpi-btn-primary">
                             <span id="hsCta"><?= e($firstSpot['service_cta']) ?></span>
                             <span class="cpi-btn-arrow" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+                        </a>
+                        <a href="system-details.php?slug=<?= e($firstSpot['system_slug'] ?? 'polyurethane-waterproofing-membranes') ?>" id="hsSystemLink" class="cpi-btn-link">
+                            <span id="hsSystemLabel"><?= e($firstSpot['system_label'] ?? 'Polyurethane (PU) Membranes') ?></span>
+                            <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
                         </a>
                     </div>
                 </div>
@@ -538,41 +558,66 @@ ob_start();
 </script>
 
 <!-- =========================================================================
-     SECTION 07 — WHY CHOOSE US (Dark Navy Interactive List)
+     SECTION 07 — WHY CHOOSE US (Dark Navy Icon-Driven Engineering Advantage)
      ========================================================================= -->
 <section class="cpi-section cpi-section-navy position-relative overflow-hidden">
     <div class="cpi-blueprint-grid" aria-hidden="true"></div>
     <div class="container-xxl position-relative">
-        <div class="row mb-5">
-            <div class="col-lg-8">
-                <div class="cpi-eyebrow cpi-eyebrow-light">
-                    <span class="cpi-eyebrow-line" aria-hidden="true"></span>
-                    <span>THE CPI ADVANTAGE</span>
-                </div>
-                <h2 class="cpi-section-title">Why Leading Developers &amp; Architects Partner With Us</h2>
-            </div>
-        </div>
-
         <div class="row g-4 g-lg-5 align-items-start">
-            <div class="col-lg-7">
-                <div class="cpi-why-list" id="cpiWhyList">
-                    <?php foreach ($whyChooseUs as $idx => $item): ?>
-                        <button type="button" class="cpi-why-item <?= $idx === 0 ? 'is-active' : '' ?>"
-                            data-why-image="<?= e($item['image']) ?>" aria-expanded="<?= $idx === 0 ? 'true' : 'false' ?>">
-                            <span class="cpi-why-head">
-                                <span class="cpi-why-num"><?= e($item['number']) ?></span>
-                                <span class="cpi-why-title"><?= e($item['title']) ?></span>
-                                <i class="bi bi-chevron-down" aria-hidden="true"></i>
-                            </span>
-                            <span class="cpi-why-desc"><?= e($item['description']) ?></span>
-                        </button>
-                    <?php endforeach; ?>
+            <!-- Left Sticky Summary & Key Industry Metrics -->
+            <div class="col-lg-5">
+                <div class="cpi-adv-summary">
+                    <div class="cpi-eyebrow cpi-eyebrow-light">
+                        <span class="cpi-eyebrow-line" aria-hidden="true"></span>
+                        <span>OUR CORE ADVANTAGE</span>
+                    </div>
+                    <h2 class="cpi-section-title">Why Leading Developers &amp; Architects Partner With Us</h2>
+                    <p class="text-white-50 mb-4">
+                        Partnering with an independent waterproofing consultant protects your asset from the ground up—bridging architectural vision, structural engineering, and on-site execution.
+                    </p>
+
+                    <div class="cpi-adv-stat-grid d-none mb-4">
+                        <div class="cpi-adv-stat">
+                            <strong>1–2%</strong>
+                            <span>Share of total construction cost</span>
+                        </div>
+                        <div class="cpi-adv-stat">
+                            <strong>80%+</strong>
+                            <span>Of post-handover building defects</span>
+                        </div>
+                        <div class="cpi-adv-stat is-wide">
+                            <strong>10× – 50×</strong>
+                            <span>Higher cost to rectify failed waterproofing after occupancy</span>
+                        </div>
+                    </div>
+
+                    <a href="contact.php#consultation-form" class="cpi-btn cpi-btn-accent">
+                        <span>Schedule a Consultation</span>
+                        <span class="cpi-btn-arrow" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+                    </a>
                 </div>
             </div>
-            <div class="col-lg-5">
-                <div class="cpi-why-visual">
-                    <img id="cpiWhyPreviewImg" src="<?= e($whyChooseUs[0]['image']) ?>"
-                        alt="Engineering consultancy visual" width="800" height="600" loading="lazy">
+
+            <!-- Right Chamfered Icon-Driven Accordion -->
+            <div class="col-lg-7">
+                <div class="cpi-adv-accordion" id="cpiWhyAccordion">
+                    <?php foreach ($whyChooseUs as $idx => $item): ?>
+                        <div class="cpi-adv-item">
+                            <button type="button"
+                                    class="cpi-adv-trigger"
+                                    aria-expanded="<?= $idx === 0 ? 'true' : 'false' ?>">
+                                <span class="cpi-adv-icon" aria-hidden="true">
+                                    <i class="bi <?= e($item['icon'] ?? 'bi-shield-check') ?>"></i>
+                                </span>
+                                <span class="cpi-adv-num d-none"><?= e($item['number']) ?></span>
+                                <span class="cpi-adv-title"><?= e($item['title']) ?></span>
+                                <span class="cpi-adv-chev" aria-hidden="true"><i class="bi bi-chevron-down"></i></span>
+                            </button>
+                            <div class="cpi-adv-panel">
+                                <p class="mb-0"><?= e($item['description']) ?></p>
+                            </div>
+                        </div>
+                    <?php endforeach; ?>
                 </div>
             </div>
         </div>
@@ -603,14 +648,11 @@ ob_start();
                 </div>
                 <h2 class="cpi-section-title">Experience Behind Every Recommendation</h2>
                 <p class="cpi-lead">
-                    Led by <?= e($siteConfig['founder_name']) ?>, Concrete Products India brings
-                    <?= e($siteConfig['experience_years']) ?> years of field-tested waterproofing and civil engineering
-                    advisory* to complex building envelopes.
+                    Founded in 2024 by <?= e($siteConfig['founder_name']) ?>, Concrete Products India brings
+                    <?= e($siteConfig['experience_years']) ?> years of overall industry experience (26 years in Waterproofing, 6 years in the Cement Industry, and 2 years in Construction) to complex building envelopes.
                 </p>
                 <p>
-                    Every recommendation issued by CPI is anchored in practical constructability, polymer chemistry
-                    awareness, and an unwavering commitment to independent technical judgement—free from product-sales
-                    bias.
+                    Over a decade at Technical Director level, Mr. Mathur has redesigned specifications, updated lists of makes, and resolved chronic waterproofing failures across prestigious government and private developments in Delhi NCR and Bihar.
                 </p>
                 <div class="row g-3 my-4">
                     <div class="col-sm-6">

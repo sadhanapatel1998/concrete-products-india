@@ -5,8 +5,8 @@
 
 @media (min-width: 1200px) and (max-width: 1380px) {
     .container-xxl {
-        padding-left: 2rem;
-        padding-right: 2rem;
+        padding-left: 5rem;
+        padding-right: 5rem;
     }
 }
 
@@ -125,6 +125,9 @@
     }
     .cpi-hotspot-panel {
         padding: 1.35rem;
+    }
+    .cpi-hotspot-zone-grid {
+        grid-template-columns: 1fr;
     }
     .cpi-footer-bottom {
         flex-direction: column;
