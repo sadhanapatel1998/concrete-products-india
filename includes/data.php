@@ -367,7 +367,7 @@ $industriesList = [
         'short'       => 'High-rise residential towers, townships, basements, podiums, and clubhouses.',
         'challenges'  => 'Tight construction schedules, multi-level basements, landscaped podiums, and post-handover defect liability.',
         'value'       => 'Standardised specifications across towers, vendor-neutral BOQs, and stage-wise quality sign-offs.',
-        'image'       => 'assets/images/industries/industry-commercial.jpg',
+        'image'       => 'assets/images/industries/real-estate.jpg',
     ],
     [
         'id'          => 'government-psu',
@@ -375,7 +375,7 @@ $industriesList = [
         'short'       => 'Public buildings, secretariats, judicial complexes, and institutional estates.',
         'challenges'  => 'Compliance with CPWD/IS standards, transparent tender specifications, and long-term asset durability.',
         'value'       => 'Vendor-neutral technical specifications, audit-ready documentation, and independent quality verification.',
-        'image'       => 'assets/images/banner/hero-1.jpg',
+        'image'       => 'assets/images/projects/delhi-secretariat.jpg',
     ],
     [
         'id'          => 'architects-structural',
@@ -391,7 +391,7 @@ $industriesList = [
         'short'       => 'Manufacturing plants, warehouses, water retaining structures, and utility corridors.',
         'challenges'  => 'Chemical exposure, heavy floor loads, thermal shock, and continuous operational uptime.',
         'value'       => 'Protective coating systems, chemical-resistant linings, and minimal-downtime rehabilitation.',
-        'image'       => 'assets/images/industries/industry-commercial.jpg',
+        'image'       => 'assets/images/industries/industrial-infra.jpg',
     ],
     [
         'id'          => 'healthcare',
@@ -399,7 +399,7 @@ $industriesList = [
         'short'       => 'Multi-specialty hospitals, diagnostic centres, and sterile clinical facilities.',
         'challenges'  => 'Zero tolerance for dampness, fungal growth, or operational disruption during remedial works.',
         'value'       => 'Hygienic, low-VOC system selection and non-intrusive diagnostic & rehabilitation planning.',
-        'image'       => 'assets/images/about/about-main.jpg',
+        'image'       => 'assets/images/industries/healthcare.jpg',
     ],
     [
         'id'          => 'education',
@@ -407,7 +407,7 @@ $industriesList = [
         'short'       => 'Universities, campuses, laboratories, hostels, and auditoriums.',
         'challenges'  => 'Large exposed roof spans, wet areas, and multi-building campus maintenance.',
         'value'       => 'Lifecycle-cost optimised waterproofing strategies and preventive maintenance audits.',
-        'image'       => 'assets/images/banner/hero-3.jpg',
+        'image'       => 'assets/images/industries/education.jpg',
     ],
     [
         'id'          => 'facility-management',
@@ -415,7 +415,7 @@ $industriesList = [
         'short'       => 'Commercial IT parks, corporate campuses, and operational retail malls.',
         'challenges'  => 'Recurring terrace or basement seepage, expansion joint wear, and tenant disruption.',
         'value'       => 'Pinpoint leakage diagnostics and targeted, cost-effective remedial scopes.',
-        'image'       => 'assets/images/about/about-inspect.jpg',
+        'image'       => 'assets/images/industries/facility-management.jpg',
     ],
     [
         'id'          => 'existing-buildings',
@@ -423,6 +423,6 @@ $industriesList = [
         'short'       => 'Independent residences, heritage properties, housing societies, and commercial buildings.',
         'challenges'  => 'Chronic dampness, ceiling spalling, bathroom/terrace leaks, and conflicting contractor quotes.',
         'value'       => 'Honest, independent root-cause diagnosis before spending on expensive treatments.',
-        'image'       => 'assets/images/industries/industry-commercial.jpg',
+        'image'       => 'assets/images/industries/existing-buildings.jpg',
     ],
 ];
