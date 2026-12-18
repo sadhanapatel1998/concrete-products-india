@@ -581,7 +581,7 @@ ob_start();
 <section class="cpi-section cpi-section-navy position-relative overflow-hidden">
     <div class="cpi-blueprint-grid" aria-hidden="true"></div>
     <div class="container-xxl position-relative">
-        <div class="row g-4 g-lg-5 align-items-stretch">
+        <div class="row g-4 g-lg-5 align-items-start">
             <!-- Left Sticky Summary & Key Industry Metrics -->
             <div class="col-lg-5">
                 <div class="cpi-adv-summary">

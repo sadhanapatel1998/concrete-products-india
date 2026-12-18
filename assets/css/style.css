@@ -4088,7 +4088,7 @@ a.cpi-consult-contact-val:hover {
   border-left: 3px solid var(--cpi-accent);
   border-radius: 5px;
   font-size: 1rem;
-  font-weight: 500;
+  font-weight: 600;
   color: var(--cpi-white);
   transition:
     background-color var(--cpi-transition),
@@ -4098,8 +4098,7 @@ a.cpi-consult-contact-val:hover {
 }
 
 .cpi-ind-jump-pill span {
-  font-family: var(--cpi-font-heading);
-  font-size: 0.72rem;
+  font-size: 1rem;
   font-weight: 800;
   color: var(--cpi-accent);
 }
@@ -4274,4 +4273,180 @@ a.cpi-consult-contact-val:hover {
     grid-template-columns: 1fr;
     gap: 0.25rem;
   }
+}
+
+/* ==========================================================================
+   PROJECTS PAGE ENHANCEMENTS (projects.php)
+   ========================================================================== */
+.cpi-proj-total-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45rem 0.95rem;
+  background: var(--cpi-navy);
+  color: var(--cpi-white);
+  border: 1px solid rgba(0, 163, 206, 0.35);
+  border-left: 3px solid var(--cpi-accent);
+  border-radius: 5px;
+  font-family: var(--cpi-font-heading);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.cpi-proj-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding: 0.85rem 1rem;
+  background: var(--cpi-white);
+  border: 1px solid var(--cpi-border);
+  border-radius: 8px;
+}
+
+.cpi-proj-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.48rem 0.95rem;
+  background: var(--cpi-light);
+  border: 1px solid var(--cpi-border);
+  border-radius: 5px;
+  font-family: var(--cpi-font-heading);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--cpi-heading);
+  cursor: pointer;
+  transition:
+    background-color var(--cpi-transition),
+    border-color var(--cpi-transition),
+    color var(--cpi-transition);
+}
+
+.cpi-proj-filter-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 20px;
+  padding: 0 0.35rem;
+  border-radius: 4px;
+  background: rgba(25, 74, 120, 0.1);
+  color: var(--cpi-primary);
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.cpi-proj-filter-btn:hover {
+  border-color: var(--cpi-accent);
+  color: var(--cpi-primary);
+}
+
+.cpi-proj-filter-btn.is-active {
+  background: var(--cpi-navy);
+  border-color: var(--cpi-navy);
+  color: var(--cpi-white);
+}
+
+.cpi-proj-filter-btn.is-active .cpi-proj-filter-count {
+  background: var(--cpi-accent);
+  color: var(--cpi-deep);
+}
+
+.cpi-proj-page-card {
+  border-top: 3px solid var(--cpi-primary);
+  border-radius: 6px 0 6px 6px;
+  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%);
+}
+
+.cpi-proj-page-card:hover {
+  border-top-color: var(--cpi-accent);
+}
+
+.cpi-proj-page-card .cpi-project-media {
+  border-bottom: 3px solid var(--cpi-primary);
+}
+
+.cpi-proj-page-card:hover .cpi-project-media {
+  border-bottom-color: var(--cpi-accent);
+}
+
+.cpi-proj-num-tag {
+  position: absolute;
+  right: 0.85rem;
+  bottom: 0.85rem;
+  background: rgba(4, 19, 34, 0.9);
+  color: var(--cpi-accent);
+  font-family: var(--cpi-font-heading);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  padding: 0.22rem 0.55rem;
+  border-left: 2.5px solid var(--cpi-accent);
+  border-radius: 3px;
+}
+
+.cpi-proj-page-card .cpi-service-cta {
+  color: var(--cpi-accent);
+  border-top-color: rgba(255, 255, 255, 0.14);
+}
+
+.cpi-proj-page-card .cpi-service-cta-arrow {
+  background: rgba(0, 163, 206, 0.16);
+  color: var(--cpi-accent);
+}
+
+.cpi-proj-page-card:hover .cpi-service-cta {
+  color: var(--cpi-white);
+}
+
+.cpi-proj-page-card:hover .cpi-service-cta-arrow {
+  background: var(--cpi-accent);
+  color: var(--cpi-deep);
+  transform: translate(2px, -2px);
+}
+
+.cpi-gov-table-wrap {
+  background: var(--cpi-white);
+  border: 1px solid var(--cpi-border);
+  border-top: 3px solid var(--cpi-accent);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--cpi-shadow-card);
+}
+
+.cpi-gov-table thead th {
+  background: var(--cpi-navy);
+  color: var(--cpi-white);
+  font-family: var(--cpi-font-heading);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 1rem 1.15rem;
+  border-bottom: 2px solid var(--cpi-accent);
+}
+
+.cpi-gov-table tbody td {
+  padding: 0.95rem 1.15rem;
+  border-color: var(--cpi-border);
+  font-size: 0.92rem;
+}
+
+.cpi-gov-table tbody tr:hover {
+  background-color: var(--cpi-light);
+}
+
+.cpi-gov-sr {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 30px;
+  height: 24px;
+  border-radius: 4px;
+  background: var(--cpi-light);
+  border: 1px solid var(--cpi-border);
+  color: var(--cpi-primary);
+  font-family: var(--cpi-font-heading);
+  font-size: 0.74rem;
+  font-weight: 800;
 }
