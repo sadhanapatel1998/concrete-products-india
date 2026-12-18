@@ -155,7 +155,7 @@ require __DIR__ . '/includes/page-banner.php';
                                         </button>
                                     </h4>
                                     <div id="faq-<?= $fIdx ?>" class="accordion-collapse collapse <?= $fIdx === 0 ? 'show' : '' ?>" data-bs-parent="#serviceFaq">
-                                        <div class="accordion-body small"><?= e($faq['a']) ?></div>
+                                        <div class="accordion-body"><?= e($faq['a']) ?></div>
                                     </div>
                                 </div>
                             <?php endforeach; ?>

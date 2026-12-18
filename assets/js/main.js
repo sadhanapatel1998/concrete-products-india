@@ -229,4 +229,25 @@ document.addEventListener('DOMContentLoaded', () => {
     if (typeof GLightbox !== 'undefined' && document.querySelector('.glightbox')) {
         GLightbox({ selector: '.glightbox' });
     }
+
+    // 11. Industries Jump Bar Horizontal Scroll Arrows
+    const indJumpBar = document.getElementById('indJumpBar');
+    const indJumpPrev = document.getElementById('indJumpPrev');
+    const indJumpNext = document.getElementById('indJumpNext');
+    if (indJumpBar && indJumpPrev && indJumpNext) {
+        const updateJumpArrows = () => {
+            const maxScroll = indJumpBar.scrollWidth - indJumpBar.clientWidth;
+            indJumpPrev.disabled = indJumpBar.scrollLeft <= 2;
+            indJumpNext.disabled = indJumpBar.scrollLeft >= maxScroll - 2;
+        };
+        indJumpPrev.addEventListener('click', () => {
+            indJumpBar.scrollBy({ left: -280, behavior: 'smooth' });
+        });
+        indJumpNext.addEventListener('click', () => {
+            indJumpBar.scrollBy({ left: 280, behavior: 'smooth' });
+        });
+        indJumpBar.addEventListener('scroll', updateJumpArrows, { passive: true });
+        window.addEventListener('resize', updateJumpArrows);
+        updateJumpArrows();
+    }
 });

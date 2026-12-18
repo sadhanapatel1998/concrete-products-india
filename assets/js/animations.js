@@ -79,8 +79,9 @@ document.addEventListener('DOMContentLoaded', () => {
     // Knowledge Centre Blog Cards
     assignAos('.cpi-blog-card', 'zoom-in', 100, 3);
 
-    // Project Grid Cards (projects.php), Industry Cards (industries.php), Tables
-    assignAos('.cpi-projects-grid .cpi-project-card, .cpi-ind-detail-card', 'zoom-in', 85, 3);
+    // Project Grid Cards (projects.php), Industry Rows (industries.php), Tables
+    assignAos('.cpi-projects-grid .cpi-project-card', 'zoom-in', 85, 3);
+    assignAos('.cpi-ind-row', 'fade-up', 60, 2);
     assignAos('.cpi-gov-table-wrap', 'fade-up', 0);
 
     // Forms, Sidebars & Contact Panels
