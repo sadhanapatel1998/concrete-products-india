@@ -4611,3 +4611,16 @@ a.cpi-consult-contact-val:hover {
     border-top: 1px solid var(--cpi-border);
   }
 }
+
+.cpi-btn-whatsapp {
+  background-color: #16a34a;
+  color: var(--cpi-white);
+}
+
+.cpi-btn-whatsapp::before {
+  background: #15803d;
+}
+
+.cpi-btn-whatsapp:hover {
+  color: var(--cpi-white);
+}

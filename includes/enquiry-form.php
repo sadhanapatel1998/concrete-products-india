@@ -5,9 +5,10 @@
  * Includes CSRF protection, honeypot spam trap, client & server validation,
  * and AJAX submission to send-enquiry.php.
  */
-global $servicesList;
+global $servicesList, $siteConfig;
 $csrfToken = getCsrfToken();
 $preselectedService = $preselectedService ?? '';
+$waNumber = preg_replace('/\D/', '', (string) ($siteConfig['whatsapp_number'] ?? '9195600808087'));
 ?>
 <form id="cpiEnquiryForm" action="send-enquiry.php" method="POST" class="cpi-enquiry-form" novalidate>
     <input type="hidden" name="csrf_token" value="<?= e($csrfToken) ?>">
@@ -21,24 +22,24 @@ $preselectedService = $preselectedService ?? '';
         <div class="col-md-6">
             <div class="cpi-field">
                 <label for="full_name" class="cpi-label">Full Name <span class="text-danger">*</span></label>
-                <input type="text" class="form-control cpi-input" id="full_name" name="full_name" required placeholder="e.g., Rajesh Sharma" autocomplete="name">
-                <div class="invalid-feedback">Please enter your full name.</div>
+                <input type="text" class="form-control cpi-input" id="full_name" name="full_name" required minlength="2" maxlength="80" placeholder="e.g., Rajesh Sharma" autocomplete="name">
+                <div class="invalid-feedback">Please enter your full name (at least 2 letters).</div>
             </div>
         </div>
 
         <div class="col-md-6">
             <div class="cpi-field">
                 <label for="organisation_name" class="cpi-label">Organisation Name <span class="text-danger">*</span></label>
-                <input type="text" class="form-control cpi-input" id="organisation_name" name="organisation_name" required placeholder="Company / Department / Institution" autocomplete="organization">
-                <div class="invalid-feedback">Please enter your organisation name.</div>
+                <input type="text" class="form-control cpi-input" id="organisation_name" name="organisation_name" required minlength="2" maxlength="120" placeholder="Company / Department / Institution" autocomplete="organization">
+                <div class="invalid-feedback">Please enter your organisation name (at least 2 characters).</div>
             </div>
         </div>
 
         <div class="col-md-6">
             <div class="cpi-field">
                 <label for="mobile_number" class="cpi-label">Mobile Number <span class="text-danger">*</span></label>
-                <input type="tel" class="form-control cpi-input" id="mobile_number" name="mobile_number" required placeholder="+91 98XXX XXXXX" pattern="[+\d\s\-()]{8,20}" autocomplete="tel">
-                <div class="invalid-feedback">Please enter a valid contact number.</div>
+                <input type="tel" class="form-control cpi-input" id="mobile_number" name="mobile_number" required placeholder="+91 98XXX XXXXX" autocomplete="tel">
+                <div class="invalid-feedback">Please enter a valid 10–15 digit mobile number.</div>
             </div>
         </div>
 
@@ -53,8 +54,8 @@ $preselectedService = $preselectedService ?? '';
         <div class="col-md-6">
             <div class="cpi-field">
                 <label for="project_location" class="cpi-label">Project Location <span class="text-danger">*</span></label>
-                <input type="text" class="form-control cpi-input" id="project_location" name="project_location" required placeholder="City / State">
-                <div class="invalid-feedback">Please specify the project location.</div>
+                <input type="text" class="form-control cpi-input" id="project_location" name="project_location" required minlength="2" maxlength="100" placeholder="City / State">
+                <div class="invalid-feedback">Please specify the project city or state.</div>
             </div>
         </div>
 
@@ -120,8 +121,8 @@ $preselectedService = $preselectedService ?? '';
         <div class="col-12">
             <div class="cpi-field">
                 <label for="project_description" class="cpi-label">Project Description &amp; Technical Requirements <span class="text-danger">*</span></label>
-                <textarea class="form-control cpi-textarea" id="project_description" name="project_description" rows="4" required placeholder="Briefly describe the structure, affected zones (basement, podium, terrace, water tanks), approximate area, or specific leakage concerns..."></textarea>
-                <div class="invalid-feedback">Please provide a brief project description.</div>
+                <textarea class="form-control cpi-textarea" id="project_description" name="project_description" rows="4" required minlength="15" maxlength="1500" placeholder="Briefly describe the structure, affected zones (basement, podium, terrace, water tanks), approximate area, or specific leakage concerns..."></textarea>
+                <div class="invalid-feedback">Please provide at least 15 characters describing your project requirements.</div>
             </div>
         </div>
 
@@ -130,9 +131,12 @@ $preselectedService = $preselectedService ?? '';
         </div>
 
         <div class="col-12">
-            <button type="submit" class="cpi-btn cpi-btn-primary w-100 justify-content-center" id="cpiSubmitBtn">
-                <span class="cpi-btn-label">Submit Technical Enquiry</span>
-                <span class="cpi-btn-spinner spinner-border spinner-border-sm d-none" role="status" aria-hidden="true"></span>
+            <button type="submit"
+                    class="cpi-btn cpi-btn-whatsapp w-100 justify-content-center"
+                    id="cpiWhatsappBtn"
+                    data-wa-number="<?= e($waNumber) ?>">
+                <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                <span>Send on WhatsApp</span>
                 <span class="cpi-btn-arrow" aria-hidden="true">
                     <i class="bi bi-arrow-up-right"></i>
                 </span>
