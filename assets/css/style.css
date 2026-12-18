@@ -1079,7 +1079,7 @@ img {
 
 .cpi-cred-value {
   font-family: var(--cpi-font-heading);
-  font-size: clamp(1.12rem, 1.02rem + 0.35vw, 1.34rem);
+  font-size: clamp(1.3rem, 1.02rem + 0.35vw, 1.34rem);
   font-weight: 800;
   color: var(--cpi-navy);
   line-height: 1.2;

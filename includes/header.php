@@ -7,6 +7,39 @@ $activePage = $activePage ?? '';
 ?>
 <a class="skip-to-content" href="#main-content">Skip to main content</a>
 
+<!-- Mobile-Only Top Info Bar (non-sticky; scrolls away while main header stays sticky) -->
+<div class="cpi-mobile-topbar d-xl-none">
+    <div class="container-xxl">
+        <div class="cpi-mobile-topbar-inner">
+            <div class="cpi-mobile-top-left">
+                <a href="<?= e(formatTelHref($siteConfig['mobile_href'] ?? $siteConfig['phone_href'])) ?>" class="cpi-mobile-top-link">
+                    <span class="cpi-mobile-top-icon" aria-hidden="true"><i class="bi bi-telephone"></i></span>
+                    <span><?= e($siteConfig['mobile_display'] ?? $siteConfig['phone_display']) ?></span>
+                </a>
+                <span class="cpi-mobile-top-sep d-none d-sm-inline" aria-hidden="true"></span>
+                <span class="cpi-mobile-top-loc d-none d-sm-inline-flex">
+                    <i class="bi bi-geo-alt" aria-hidden="true"></i>
+                    <span><?= e($siteConfig['address_short']) ?></span>
+                </span>
+            </div>
+            <div class="cpi-mobile-top-actions">
+                <a href="mailto:<?= e($siteConfig['email']) ?>" class="cpi-mobile-top-icon-btn" aria-label="Email Concrete Products India">
+                    <i class="bi bi-envelope" aria-hidden="true"></i>
+                </a>
+                <?php if (!empty($siteConfig['whatsapp_number'])): ?>
+                    <a href="https://wa.me/<?= e($siteConfig['whatsapp_number']) ?>" target="_blank" rel="noopener noreferrer" class="cpi-mobile-top-icon-btn is-wa" aria-label="WhatsApp">
+                        <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                    </a>
+                <?php endif; ?>
+                <a href="contact.php#consultation-form" class="cpi-mobile-top-cta">
+                    <span>Consult</span>
+                    <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
 <header class="cpi-header" id="siteHeader">
     <!-- Upper White Tier: Logo, Office, Mobile, CTA -->
     <div class="cpi-header-upper">
