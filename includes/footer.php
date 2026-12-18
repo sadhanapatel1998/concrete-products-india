@@ -14,17 +14,21 @@ $currentYear = date('Y');
             <!-- Brand & Intro -->
             <div class="col-lg-4 col-md-6">
                 <div class="cpi-footer-logo-wrap">
-                    <img src="<?= e($siteConfig['primary_logo']) ?>" alt="<?= e($siteConfig['primary_logo_alt']) ?>" class="cpi-footer-logo" width="175" height="46">
+                    <img src="<?= e($siteConfig['primary_logo']) ?>" alt="<?= e($siteConfig['primary_logo_alt']) ?>" class="cpi-footer-logo" width="100">
                 </div>
                 <p class="cpi-footer-tagline mt-3"><?= e($siteConfig['tagline']) ?></p>
                 <p class="cpi-footer-intro">
                     An independent waterproofing consultancy in <?= e($siteConfig['address_short']) ?> delivering technical specifications, system selection, leakage investigation, and quality supervision for lasting structural protection.
                 </p>
-                <div class="mt-3">
-                    <a href="<?= e($siteConfig['company_profile_url']) ?>" class="cpi-footer-profile-btn" download>
+                <!-- <div class="mt-3">
+                    <a href="<? //= e($siteConfig['company_profile_url']) ?>" class="cpi-footer-profile-btn" download>
                         <i class="bi bi-file-earmark-arrow-down" aria-hidden="true"></i>
-                        <span><?= e($siteConfig['company_profile_label']) ?></span>
+                        <span><? //= e($siteConfig['company_profile_label']) ?></span>
                     </a>
+                </div> -->
+
+                <div class="social-icons">
+
                 </div>
             </div>
 

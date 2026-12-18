@@ -48,7 +48,7 @@ $blogsList = [
         'date'          => 'Draft — Pending Publication Date',
         'read_time'     => '7 min read',
         'review_status' => 'pending_review',
-        'image'         => 'assets/images/blogs/blog-engineering.jpg',
+        'image'         => 'assets/images/about/about-inspect.jpg',
         'excerpt'       => 'Why below-grade structures leak—from neglected tie-rod holes and displaced waterbars to unprotected retaining wall membranes.',
         'sections'      => [
             [
@@ -75,7 +75,7 @@ $blogsList = [
         'date'          => 'Draft — Pending Publication Date',
         'read_time'     => '6 min read',
         'review_status' => 'pending_review',
-        'image'         => 'assets/images/blogs/blog-engineering.jpg',
+        'image'         => 'assets/images/expertise/system-membrane.jpg',
         'excerpt'       => 'Comparing elasticity, substrate moisture tolerance, crack-bridging, and ideal use cases for PU and cementitious systems.',
         'sections'      => [
             [

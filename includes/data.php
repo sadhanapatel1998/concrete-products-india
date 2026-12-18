@@ -350,13 +350,13 @@ $consultancyDivisions = [
 
 // 7-Step Consultancy Process
 $processSteps = [
-    ['step' => '01', 'title' => 'Initial Consultation',       'desc' => 'Understanding project scope, structural drawings, site conditions, and performance expectations.'],
-    ['step' => '02', 'title' => 'Site Inspection',            'desc' => 'Physical walkthrough, moisture mapping, substrate evaluation, and exposure assessment.'],
-    ['step' => '03', 'title' => 'Technical Investigation',    'desc' => 'Root-cause diagnostics for existing leakages or geotechnical/hydrostatic review for new builds.'],
-    ['step' => '04', 'title' => 'System Selection',           'desc' => 'Unbiased comparative evaluation of waterproofing technologies suited to each structural zone.'],
-    ['step' => '05', 'title' => 'Design & Recommendations',   'desc' => 'Detailed technical specifications, junction details, BOQ inputs, and method statements.'],
-    ['step' => '06', 'title' => 'Quality Supervision',        'desc' => 'Stage-wise site inspections, mock-up approvals, and execution compliance verification.'],
-    ['step' => '07', 'title' => 'Final Assessment',           'desc' => 'Ponding/flood testing review, snag closure, and handover technical documentation.'],
+    ['step' => '01', 'phase' => 'DISCOVERY',    'icon' => 'bi-chat-square-text',   'title' => 'Initial Consultation',     'desc' => 'Understanding project scope, structural drawings, site conditions, and performance expectations.'],
+    ['step' => '02', 'phase' => 'SITE AUDIT',   'icon' => 'bi-search',             'title' => 'Site Inspection',          'desc' => 'Physical walkthrough, moisture mapping, substrate evaluation, and exposure assessment.'],
+    ['step' => '03', 'phase' => 'DIAGNOSTICS',  'icon' => 'bi-activity',           'title' => 'Technical Investigation',  'desc' => 'Root-cause diagnostics for existing leakages or hydrostatic review for new builds.'],
+    ['step' => '04', 'phase' => 'EVALUATION',   'icon' => 'bi-layers',             'title' => 'System Selection',         'desc' => 'Unbiased comparative evaluation of waterproofing technologies suited to each structural zone.'],
+    ['step' => '05', 'phase' => 'ENGINEERING',  'icon' => 'bi-file-earmark-ruled', 'title' => 'Design & Recommendations', 'desc' => 'Detailed technical specifications, junction details, BOQ inputs, and method statements.'],
+    ['step' => '06', 'phase' => 'EXECUTION',    'icon' => 'bi-clipboard2-check',   'title' => 'Quality Supervision',      'desc' => 'Stage-wise site inspections, mock-up approvals, and execution compliance verification.'],
+    ['step' => '07', 'phase' => 'HANDOVER',     'icon' => 'bi-award',              'title' => 'Final Assessment',         'desc' => 'Ponding/flood testing review, snag closure, and handover technical documentation.'],
 ];
 
 // Industries Served

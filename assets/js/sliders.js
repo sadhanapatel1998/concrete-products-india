@@ -36,21 +36,22 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 2. Featured Projects Carousel (partial next slide visible on larger screens)
+    // 2. Featured Projects Carousel (4 cards on desktop)
     const projEl = document.getElementById('cpiProjectsSwiper');
     if (projEl) {
         const projFraction = document.getElementById('projectFraction');
         new Swiper(projEl, {
-            slidesPerView: 1.12,
-            spaceBetween: 20,
+            slidesPerView: 1.15,
+            spaceBetween: 16,
             speed: prefersReducedMotion ? 10 : 650,
             navigation: {
                 nextEl: '#projNext',
                 prevEl: '#projPrev',
             },
             breakpoints: {
-                768: { slidesPerView: 2.15, spaceBetween: 24 },
-                1200: { slidesPerView: 2.45, spaceBetween: 28 },
+                576: { slidesPerView: 2, spaceBetween: 18 },
+                992: { slidesPerView: 3, spaceBetween: 22 },
+                1200: { slidesPerView: 3, spaceBetween: 24 },
             },
             on: {
                 slideChange(sw) {
@@ -58,6 +59,34 @@ document.addEventListener('DOMContentLoaded', () => {
                         const current = String(sw.realIndex + 1).padStart(2, '0');
                         const total = String(sw.slides.length).padStart(2, '0');
                         projFraction.textContent = `${current} / ${total}`;
+                    }
+                },
+            },
+        });
+    }
+
+    // 3. Industries & Stakeholders Slider
+    const indEl = document.getElementById('cpiIndustriesSwiper');
+    if (indEl) {
+        const indFraction = document.getElementById('indFraction');
+        new Swiper(indEl, {
+            slidesPerView: 1.15,
+            spaceBetween: 16,
+            speed: prefersReducedMotion ? 10 : 650,
+            navigation: {
+                nextEl: '#indNext',
+                prevEl: '#indPrev',
+            },
+            breakpoints: {
+                576: { slidesPerView: 2, spaceBetween: 18 },
+                992: { slidesPerView: 3, spaceBetween: 24 },
+            },
+            on: {
+                slideChange(sw) {
+                    if (indFraction) {
+                        const current = String(sw.realIndex + 1).padStart(2, '0');
+                        const total = String(sw.slides.length).padStart(2, '0');
+                        indFraction.textContent = `${current} / ${total}`;
                     }
                 },
             },
