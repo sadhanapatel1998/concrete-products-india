@@ -9,6 +9,8 @@ $fullTitle = isset($pageTitle) && $pageTitle !== ''
     : $siteConfig['company_name'] . ' — ' . $siteConfig['tagline'];
 
 $metaDesc = $pageDescription ?? 'Independent waterproofing consultancy in New Delhi, India offering system selection, technical specifications, leakage investigation, and quality supervision.';
+$metaKeywords = $pageKeywords ?? 'Waterproofing Consultant in India, Waterproofing Consultant in Delhi NCR, Waterproofing Consultancy Services, Independent Waterproofing Consultant, Waterproofing Technical Consultant, Basement Waterproofing Consultant, Waterproofing Specification Consultant, Waterproofing Failure Analysis, Waterproofing Material Consultant, Waterproofing Project Consultant';
+$metaOgImage = $ogImage ?? $siteConfig['default_og_image'];
 $canonicalUrl = getCanonicalUrl($siteConfig, $pageCanonicalPath ?? '');
 ?>
 <!DOCTYPE html>
@@ -18,6 +20,8 @@ $canonicalUrl = getCanonicalUrl($siteConfig, $pageCanonicalPath ?? '');
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?= e($fullTitle) ?></title>
     <meta name="description" content="<?= e($metaDesc) ?>">
+    <meta name="keywords" content="<?= e($metaKeywords) ?>">
+    <meta name="author" content="<?= e($siteConfig['company_name']) ?>">
     <meta name="robots" content="index, follow">
     <?php if ($canonicalUrl !== ''): ?>
         <link rel="canonical" href="<?= e($canonicalUrl) ?>">
@@ -27,6 +31,8 @@ $canonicalUrl = getCanonicalUrl($siteConfig, $pageCanonicalPath ?? '');
     <meta property="og:type" content="<?= e($ogType ?? 'website') ?>">
     <meta property="og:title" content="<?= e($fullTitle) ?>">
     <meta property="og:description" content="<?= e($metaDesc) ?>">
+    <meta property="og:image" content="<?= e($metaOgImage) ?>">
+    <meta property="og:locale" content="en_IN">
     <meta property="og:site_name" content="<?= e($siteConfig['company_name']) ?>">
     <?php if ($canonicalUrl !== ''): ?>
         <meta property="og:url" content="<?= e($canonicalUrl) ?>">
@@ -64,17 +70,41 @@ $canonicalUrl = getCanonicalUrl($siteConfig, $pageCanonicalPath ?? '');
         "@type": "ProfessionalService",
         "name": <?= json_encode($siteConfig['company_name']) ?>,
         "description": <?= json_encode($siteConfig['industry']) ?>,
+        "telephone": <?= json_encode($siteConfig['phone_href']) ?>,
+        "email": <?= json_encode($siteConfig['email']) ?>,
+        "areaServed": ["India", "Delhi NCR"],
+        "openingHours": "Mo-Sa 09:30-18:30",
         "founder": {
             "@type": "Person",
             "name": <?= json_encode($siteConfig['founder_name']) ?>
         },
         "address": {
             "@type": "PostalAddress",
+            "streetAddress": "C 140, Maharana Pratap Enclave, Rani Bagh Road, Pitampura",
             "addressLocality": "New Delhi",
+            "addressRegion": "Delhi",
+            "postalCode": "110034",
             "addressCountry": "IN"
         }
     }
     </script>
+    <?php if (!empty($breadcrumbs) && is_array($breadcrumbs)):
+        $crumbItems = [['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => 'index.php']];
+        $pos = 2;
+        foreach ($breadcrumbs as $bc) {
+            $entry = ['@type' => 'ListItem', 'position' => $pos++, 'name' => $bc['label']];
+            if (!empty($bc['url'])) {
+                $entry['item'] = $bc['url'];
+            }
+            $crumbItems[] = $entry;
+        }
+    ?>
+        <script type="application/ld+json"><?= json_encode([
+            '@context' => 'https://schema.org',
+            '@type' => 'BreadcrumbList',
+            'itemListElement' => $crumbItems,
+        ], JSON_UNESCAPED_SLASHES) ?></script>
+    <?php endif; ?>
     <?php if (!empty($pageSchemaJson)): ?>
         <script type="application/ld+json"><?= $pageSchemaJson ?></script>
     <?php endif; ?>

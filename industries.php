@@ -1,6 +1,7 @@
 <?php
-$pageTitle = "Industries We Serve";
-$pageDescription = "Waterproofing consultancy for real estate developers, government departments, PSUs, architects, hospitals, universities, industrial facilities, and building owners.";
+$pageTitle = "Industries & Stakeholders We Serve";
+$pageDescription = "Waterproofing consultancy for builders, real estate developers, government departments, PSUs, architects, hospitals, universities, and industrial infrastructure across India.";
+$pageKeywords = "Waterproofing consultancy for builders, Government project waterproofing consultant, Waterproofing consultant in India, Waterproofing consultant in Delhi NCR, Structural waterproofing consultant";
 $activePage = "industries";
 $pageCanonicalPath = "industries.php";
 

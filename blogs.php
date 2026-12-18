@@ -1,6 +1,7 @@
 <?php
-$pageTitle = "Knowledge Centre";
-$pageDescription = "Technical articles and engineering guides on waterproofing consultancy, basement waterproofing, PU vs cementitious systems, and failure diagnostics.";
+$pageTitle = "Knowledge Centre — Waterproofing Guides";
+$pageDescription = "Technical articles on selecting a waterproofing consultant, basement waterproofing mistakes, PU vs cementitious waterproofing, government project specifications, and leakage root-cause analysis.";
+$pageKeywords = "Waterproofing consultant in India, Basement waterproofing consultant, PU vs cementitious waterproofing, Waterproofing failure analysis, Roof waterproofing consultancy, Waterproofing consultancy for builders";
 $activePage = "blogs";
 $pageCanonicalPath = "blogs.php";
 

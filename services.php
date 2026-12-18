@@ -1,6 +1,7 @@
 <?php
-$pageTitle = "Consultancy Services";
-$pageDescription = "Explore Concrete Products India's 10 specialised waterproofing consultancy services: system selection, specifications, BOQs, audits, leakage investigation, and supervision.";
+$pageTitle = "Waterproofing Consultancy Services & Specifications";
+$pageDescription = "Specialised waterproofing consultancy services in India: waterproofing system selection, technical specifications, BOQ & tender consultancy, waterproofing audits, leakage investigation, quality inspection, and remedial solutions.";
+$pageKeywords = "Waterproofing consultancy services, Waterproofing technical consultant, Waterproofing specification consultant, Waterproofing system selection, Waterproofing technical specifications, Waterproofing audit services, Waterproofing quality inspection, Waterproofing leakage investigation, Waterproofing remedial solutions";
 $activePage = "services";
 $pageCanonicalPath = "services.php";
 

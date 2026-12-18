@@ -1,6 +1,7 @@
 <?php
 $pageTitle = "Projects & Case Studies";
-$pageDescription = "Selected landmark projects and case studies referenced by Concrete Products India across government, institutional, commercial, and residential sectors.";
+$pageDescription = "Landmark government, institutional, commercial, and residential waterproofing consultancy case studies across India—including Delhi High Court, Raj Bhawan Patna, Rashtrapati Bhawan, GGSIPU, Delhi Secretariat, and Signature Global.";
+$pageKeywords = "Government project waterproofing consultant, Basement waterproofing consultant, Roof waterproofing consultancy, Waterproofing project consultant, Waterproofing failure analysis, Waterproofing consultant in Delhi NCR";
 $activePage = "projects";
 $pageCanonicalPath = "projects.php";
 

@@ -2,8 +2,9 @@
 /**
  * Concrete Products India (CPI) — Homepage (14 Sections)
  */
-$pageTitle = "Independent Waterproofing Consultancy in India";
-$pageDescription = "Concrete Products India (CPI) — Independent waterproofing consultancy in New Delhi providing technical specifications, system selection, leakage investigation, and quality supervision.";
+$pageTitle = "Waterproofing Consultant in India & Delhi NCR";
+$pageDescription = "Concrete Products India (CPI) — Independent waterproofing consultant in India and Delhi NCR led by Mr. R. Pankaj Mathur, offering waterproofing consultancy services, system selection, technical specifications, leakage investigation, and quality supervision.";
+$pageKeywords = "Waterproofing consultant in India, Waterproofing consultant in Delhi NCR, Waterproofing project consultant, Independent waterproofing consultant, Waterproofing consultancy services, Basement waterproofing consultant, Structural waterproofing consultant";
 $activePage = "home";
 $pageCanonicalPath = "index.php";
 

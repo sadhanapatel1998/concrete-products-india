@@ -1,6 +1,7 @@
 <?php
 $pageTitle = "Contact Us & Book a Consultation";
-$pageDescription = "Contact Concrete Products India (CPI) in New Delhi for waterproofing consultancy, system selection, leakage investigation, or project supervision.";
+$pageDescription = "Contact Concrete Products India (CPI) in Pitampura, New Delhi for independent waterproofing consultancy, system selection, technical specifications, leakage investigation, and project supervision across India.";
+$pageKeywords = "Waterproofing consultant in Delhi NCR, Waterproofing consultant in India, Book waterproofing consultation, Independent waterproofing consultant, Waterproofing leakage investigation";
 $activePage = "contact";
 $pageCanonicalPath = "contact.php";
 

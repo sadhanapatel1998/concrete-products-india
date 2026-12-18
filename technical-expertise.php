@@ -1,6 +1,7 @@
 <?php
-$pageTitle = "Technical Expertise & Waterproofing Systems";
-$pageDescription = "Educational technical overview of 9 waterproofing system families advised by Concrete Products India: PU, acrylic, cementitious, sheet membranes, crystalline, and grouting.";
+$pageTitle = "Technical Expertise, Material Selection & Failure Analysis";
+$pageDescription = "Waterproofing material consultant and basement waterproofing consultant in India covering PU membranes, acrylic coatings, cementitious systems, crystalline waterproofing, injection grouting, and waterproofing failure analysis.";
+$pageKeywords = "Basement waterproofing consultant, Waterproofing failure analysis, Waterproofing material consultant, Roof waterproofing consultancy, Liquid-applied waterproofing, Polyurethane waterproofing membranes, Crystalline waterproofing, Injection grouting";
 $activePage = "expertise";
 $pageCanonicalPath = "technical-expertise.php";
 

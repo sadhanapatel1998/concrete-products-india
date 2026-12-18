@@ -1,6 +1,7 @@
 <?php
-$pageTitle = "About Us";
-$pageDescription = "Learn about Concrete Products India (CPI), an independent waterproofing consultancy in New Delhi led by Mr. R. Pankaj Mathur.";
+$pageTitle = "Independent Waterproofing Consultant — About CPI";
+$pageDescription = "Learn about Concrete Products India (CPI), an independent waterproofing consultant in New Delhi, India led by Mr. R. Pankaj Mathur with 34+ years of waterproofing and structural advisory experience.";
+$pageKeywords = "Independent waterproofing consultant, Waterproofing consultant in India, Structural waterproofing consultant, Mr. R. Pankaj Mathur, Concrete Products India, Waterproofing technical consultant";
 $activePage = "about";
 $pageCanonicalPath = "about.php";
 
