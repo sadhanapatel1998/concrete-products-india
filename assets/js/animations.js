@@ -58,9 +58,14 @@ document.addEventListener('DOMContentLoaded', () => {
     // Why Choose Us
     assignAos('.cpi-why-item, .cpi-why-accordion-item', 'fade-up', 75, 6);
 
-    // Founder Profile
-    assignAos('.cpi-founder-card, .cpi-founder-media', 'fade-right', 0);
+    // Founder Profile (Homepage & About Page)
+    assignAos('.cpi-founder-card, .cpi-founder-media, .cpi-about-founder-card', 'fade-right', 0);
     assignAos('.cpi-founder-content, .cpi-founder-details', 'fade-left', 0);
+    assignAos('.cpi-about-founder-item', 'fade-left', 95, 3);
+
+    // About Page Divisions & Scope
+    assignAos('.cpi-about-div-card, .cpi-scope-group-card', 'zoom-in', 100, 3);
+    assignAos('.cpi-about-scope-item', 'fade-up', 55, 4);
 
     // Swipers (animate container rather than individual slides so swiped slides never stay hidden)
     assignAos('#cpiProjectsSwiper, #cpiIndustriesSwiper', 'fade-up', 0);

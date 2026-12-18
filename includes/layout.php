@@ -53,9 +53,9 @@ $canonicalUrl = getCanonicalUrl($siteConfig, $pageCanonicalPath ?? '');
     <link href="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/css/glightbox.min.css" rel="stylesheet">
 
     <!-- CPI Custom Styles -->
-    <link href="assets/css/style.css" rel="stylesheet">
-    <link href="assets/css/animations.css" rel="stylesheet">
-    <link href="assets/css/responsive.css" rel="stylesheet">
+    <link href="assets/css/style.css?v=<?= filemtime(__DIR__ . '/../assets/css/style.css') ?>" rel="stylesheet">
+    <link href="assets/css/animations.css?v=<?= filemtime(__DIR__ . '/../assets/css/animations.css') ?>" rel="stylesheet">
+    <link href="assets/css/responsive.css?v=<?= filemtime(__DIR__ . '/../assets/css/responsive.css') ?>" rel="stylesheet">
 
     <!-- Organisation Structured Data (Verified Details Only) -->
     <script type="application/ld+json">

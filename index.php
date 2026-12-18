@@ -379,7 +379,7 @@ ob_start();
             </div>
             <div class="col-lg-5 text-lg-end mt-3 mt-lg-0">
                 <a href="services.php" class="cpi-btn cpi-btn-outline-dark">
-                    <span>View All 10 Services</span>
+                    <span> All Services</span>
                     <span class="cpi-btn-arrow" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
                 </a>
             </div>
