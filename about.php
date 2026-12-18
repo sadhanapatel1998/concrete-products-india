@@ -10,7 +10,7 @@ require_once __DIR__ . '/includes/services-data.php';
 require_once __DIR__ . '/includes/systems-data.php';
 
 $bannerEyebrow = "ABOUT CONCRETE PRODUCTS INDIA";
-$bannerTitle   = "Independent Waterproofing Engineering & Advisory";
+$bannerTitle   = "About Us";
 $bannerDesc    = "Bridging polymer chemistry and civil engineering to protect structures across residential, commercial, industrial, and institutional developments.";
 $breadcrumbs   = [['label' => 'About Us', 'url' => '']];
 

@@ -2884,7 +2884,7 @@ a.cpi-consult-contact-val:hover {
   position: relative;
   background-color: var(--cpi-deep);
   color: var(--cpi-white);
-  padding: clamp(4rem, 3.2rem + 3vw, 6rem) 0;
+  padding: clamp(3rem, 3.2rem + 3vw, 4rem) 0;
   overflow: hidden;
 }
 
@@ -2892,11 +2892,11 @@ a.cpi-consult-contact-val:hover {
   position: absolute;
   inset: 0;
   background-size: cover;
-  background-position: center;
+  background-position: center bottom;
   opacity: 0.28;
 }
 
-.cpi-page-banner-overlay {
+/* .cpi-page-banner-overlay {
   position: absolute;
   inset: 0;
   background: linear-gradient(
@@ -2905,11 +2905,11 @@ a.cpi-consult-contact-val:hover {
     rgba(7, 28, 50, 0.84) 65%,
     rgba(25, 74, 120, 0.6) 100%
   );
-}
+} */
 
 .cpi-page-banner-title {
   color: var(--cpi-white);
-  font-size: clamp(2rem, 1.5rem + 2vw, 3.35rem);
+  font-size: clamp(2rem, 1.5rem + 2vw, 3rem);
   margin-bottom: 0.85rem;
 }
 
@@ -2925,7 +2925,7 @@ a.cpi-consult-contact-val:hover {
   flex-wrap: wrap;
   gap: 0.5rem;
   padding: 0;
-  margin: 0 0 1.15rem;
+    margin-bottom: 15px;
   font-size: 0.84rem;
 }
 

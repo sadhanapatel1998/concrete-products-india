@@ -12,7 +12,7 @@
 $bannerEyebrow = $bannerEyebrow ?? 'CONCRETE PRODUCTS INDIA';
 $bannerTitle   = $bannerTitle ?? ($pageTitle ?? 'Engineering Consultancy');
 $bannerDesc    = $bannerDesc ?? '';
-$bannerImage   = $bannerImage ?? 'assets/images/banner/inner-banner.jpg';
+$bannerImage   = $bannerImage ?? 'assets/images/about/auth-bg.jpg';
 $breadcrumbs   = $breadcrumbs ?? [['label' => $bannerTitle, 'url' => '']];
 ?>
 <section class="cpi-page-banner">
@@ -35,7 +35,7 @@ $breadcrumbs   = $breadcrumbs ?? [['label' => $bannerTitle, 'url' => '']];
                 </ol>
             </nav>
 
-            <div class="cpi-eyebrow cpi-eyebrow-light">
+            <div class="cpi-eyebrow cpi-eyebrow-light d-none">
                 <span class="cpi-eyebrow-line" aria-hidden="true"></span>
                 <span><?= e($bannerEyebrow) ?></span>
             </div>
@@ -43,7 +43,7 @@ $breadcrumbs   = $breadcrumbs ?? [['label' => $bannerTitle, 'url' => '']];
             <h1 class="cpi-page-banner-title"><?= e($bannerTitle) ?></h1>
 
             <?php if ($bannerDesc !== ''): ?>
-                <p class="cpi-page-banner-desc"><?= e($bannerDesc) ?></p>
+                <p class="cpi-page-banner-desc d-none"><?= e($bannerDesc) ?></p>
             <?php endif; ?>
         </div>
     </div>
