@@ -196,7 +196,7 @@ require __DIR__ . '/includes/page-banner.php';
                         </ul>
                     </div>
 
-                    <div class="cpi-sidebar-box d-none">
+                    <div class="cpi-sidebar-box">
                         <h4 class="h6 text-uppercase text-primary fw-bold mb-2">Company Credentials</h4>
                         <p class="small mb-3">Download our company profile overview for project teams and tender committees.</p>
                         <a href="<?= e($siteConfig['company_profile_url']) ?>" class="cpi-btn cpi-btn-outline-dark w-100 justify-content-center" download>

@@ -20,12 +20,12 @@ $currentYear = date('Y');
                 <p class="cpi-footer-intro">
                     An independent waterproofing consultancy in <?= e($siteConfig['address_short']) ?> delivering technical specifications, system selection, leakage investigation, and quality supervision for lasting structural protection.
                 </p>
-                <!-- <div class="mt-3">
-                    <a href="<? //= e($siteConfig['company_profile_url']) ?>" class="cpi-footer-profile-btn" download>
+                <div class="mt-3">
+                    <a href="<?= e($siteConfig['company_profile_url']) ?>" class="cpi-footer-profile-btn" download>
                         <i class="bi bi-file-earmark-arrow-down" aria-hidden="true"></i>
-                        <span><? //= e($siteConfig['company_profile_label']) ?></span>
+                        <span><?= e($siteConfig['company_profile_label']) ?></span>
                     </a>
-                </div> -->
+                </div>
 
                 <div class="social-icons">
 
@@ -102,7 +102,7 @@ $currentYear = date('Y');
            target="_blank"
            rel="noopener noreferrer"
            class="cpi-float-btn cpi-float-whatsapp"
-           aria-label="Chat on WhatsApp (Placeholder Number)">
+           aria-label="Chat on WhatsApp">
             <i class="bi bi-whatsapp" aria-hidden="true"></i>
         </a>
     <?php endif; ?>

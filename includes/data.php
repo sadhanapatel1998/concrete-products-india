@@ -35,16 +35,15 @@ $siteConfig = [
     'asset_logo_alt'     => 'ASSET Brand Logo',
     'show_asset_logo'    => false, // Configurable: enable only after client confirms placement & relationship
 
-    // Contact Details [PLACEHOLDER - VERIFY WITH CLIENT]
-    'phone_display'      => '+91 11 0000 0000 [Placeholder]',
-    'phone_href'         => '+911100000000',
-    'mobile_display'     => '+ 91 95600 808087',
+    // Contact Details (Verified)
+    'phone_display'      => '+ 91 95600808087',
+    'phone_href'         => '+9195600808087',
+    'mobile_display'     => '+ 91 95600808087',
     'mobile_href'        => '+9195600808087',
-    'whatsapp_number'    => '9195600808087', // Digits only for wa.me; leave '' to hide WhatsApp button
+    'whatsapp_number'    => '9195600808087',
     'email'              => 'concreteproductsindia@gmail.com',
     'address_short'      => 'New Delhi, India',
-    'address_full'       => 'Registered Office – C 140, Maharana Pratap Enclave, Rani Bagh Road, Pitampura, New   
-                                       Delhi – 110034',
+    'address_full'       => 'Registered Office – C 140, Maharana Pratap Enclave, Rani Bagh Road, Pitampura, New Delhi – 110034',
     'office_hours'       => 'Monday – Saturday: 9:30 AM – 6:30 PM IST',
     'google_maps_embed'  => '', // Add verified Google Maps embed URL when available
 
