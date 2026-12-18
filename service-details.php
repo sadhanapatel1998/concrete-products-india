@@ -194,6 +194,7 @@ require __DIR__ . '/includes/page-banner.php';
                                 </li>
                             <?php endforeach; ?>
                         </ul>
+                        
                     </div>
 
                     <div class="cpi-sidebar-box">

@@ -3,6 +3,26 @@
    Breakpoints covered: 320px, 375px, 425px, 576px, 768px, 992px, 1200px, 1366px, 1440px, 1920px
    ========================================================================== */
 
+/* Prevent horizontal overflow site-wide while preserving position: sticky */
+html,
+body,
+main,
+.cpi-section {
+    overflow-x: clip;
+    max-width: 100%;
+}
+
+.swiper {
+    max-width: 100%;
+}
+
+.cpi-consult-contact-val,
+.cpi-footer-contact a,
+.cpi-page-banner-title,
+.cpi-section-title {
+    overflow-wrap: break-word;
+}
+
 @media (min-width: 1200px) and (max-width: 1380px) {
     .container-xxl {
         padding-left: 5rem;
@@ -172,5 +192,11 @@
     }
     .cpi-section-title {
         font-size: 1.75rem;
+    }
+    .cpi-founder-exp-grid {
+        grid-template-columns: 1fr;
+    }
+    .cpi-hero-slide {
+        padding: 2.25rem 1.25rem 4rem;
     }
 }
