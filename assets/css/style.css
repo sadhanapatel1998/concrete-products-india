@@ -669,7 +669,15 @@ img {
 }
 
 .cpi-mega-feature-card {
-  background: var(--cpi-navy);
+  background:
+    linear-gradient(
+      145deg,
+      rgba(4, 19, 34, 0.9) 0%,
+      rgba(7, 28, 50, 0.84) 55%,
+      rgba(25, 74, 120, 0.82) 100%
+    ),
+    url("../images/about/auth-bg.jpg") center / cover no-repeat;
+  background-color: var(--cpi-navy);
   color: var(--cpi-white);
   padding: 1.6rem;
   border-radius: var(--cpi-radius-md);
@@ -677,7 +685,9 @@ img {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  border: 1px solid rgba(0, 163, 206, 0.25);
   border-left: 3px solid var(--cpi-accent);
+  box-shadow: var(--cpi-shadow-card);
 }
 
 .cpi-mega-feature-card h4 {
