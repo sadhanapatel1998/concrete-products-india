@@ -48,8 +48,10 @@ document.addEventListener('DOMContentLoaded', () => {
     // Core Pillars
     assignAos('.cpi-pillar-panel', 'fade-up', 110, 3);
 
-    // Consultancy Services Cards (grid pages & homepage)
-    assignAos('.cpi-service-card, .cpi-svc-card', 'zoom-in', 85, 3);
+    // Consultancy Services Cards (grid pages & homepage) & Service Details
+    assignAos('.cpi-service-card, .cpi-svc-card, .cpi-rel-svc-card', 'zoom-in', 85, 3);
+    assignAos('.cpi-svc-compare-card, .cpi-svc-step-card, .cpi-svc-benefit-item', 'fade-up', 80, 2);
+    assignAos('.cpi-svc-cta-banner', 'fade-up', 0);
 
     // Building Applications Diagram & Info
     assignAos('.cpi-app-diagram', 'zoom-out', 0);
