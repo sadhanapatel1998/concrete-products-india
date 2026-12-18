@@ -102,7 +102,7 @@ $blogsList = [
         'date'          => 'Draft — Pending Publication Date',
         'read_time'     => '5 min read',
         'review_status' => 'pending_review',
-        'image'         => 'assets/images/blogs/blog-engineering.jpg',
+        'image'         => 'assets/images/services/waterproofing-consultancy.jpg',
         'excerpt'       => 'Expensive materials cannot compensate for poor surface preparation, wrong system selection, or untreated entry paths.',
         'sections'      => [
             [
@@ -124,7 +124,7 @@ $blogsList = [
         'date'          => 'Draft — Pending Publication Date',
         'read_time'     => '6 min read',
         'review_status' => 'pending_review',
-        'image'         => 'assets/images/blogs/blog-engineering.jpg',
+        'image'         => 'assets/images/services/waterproofing-system-selection.jpg',
         'excerpt'       => 'Structuring vendor-neutral, performance-based waterproofing specifications and BOQs for CPWD, PSU, and institutional tenders.',
         'sections'      => [
             [
@@ -146,7 +146,7 @@ $blogsList = [
         'date'          => 'Draft — Pending Publication Date',
         'read_time'     => '6 min read',
         'review_status' => 'pending_review',
-        'image'         => 'assets/images/blogs/blog-engineering.jpg',
+        'image'         => 'assets/images/about/about-main.jpg',
         'excerpt'       => 'A systematic engineering methodology to distinguish groundwater ingress, construction joint seepage, and plumbing leaks.',
         'sections'      => [
             [
