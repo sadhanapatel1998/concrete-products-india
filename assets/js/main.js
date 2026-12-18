@@ -116,7 +116,17 @@ document.addEventListener('DOMContentLoaded', () => {
         };
 
         hsButtons.forEach((btn) => {
-            btn.addEventListener('click', () => selectHotspot(btn.getAttribute('data-hotspot-id')));
+            btn.addEventListener('click', () => {
+                const targetId = btn.getAttribute('data-hotspot-id');
+                const parentItem = btn.closest('[data-env-item]');
+                if (window.innerWidth < 992 && parentItem && parentItem.classList.contains('is-open')) {
+                    parentItem.classList.remove('is-open');
+                    btn.classList.remove('is-active');
+                    btn.setAttribute('aria-selected', 'false');
+                    return;
+                }
+                selectHotspot(targetId);
+            });
             btn.addEventListener('mouseenter', () => {
                 if (window.innerWidth >= 992) {
                     selectHotspot(btn.getAttribute('data-hotspot-id'));
