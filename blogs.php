@@ -21,13 +21,8 @@ require __DIR__ . '/includes/page-banner.php';
 ?>
 
 <?php
-$featuredSixBlogs = array_slice($blogsList, 0, 6);
-$visibleCategories = ['All'];
-foreach ($featuredSixBlogs as $bPost) {
-    if (!in_array($bPost['category'], $visibleCategories, true)) {
-        $visibleCategories[] = $bPost['category'];
-    }
-}
+$featuredBlogs = $blogsList;
+$visibleCategories = $blogCategories;
 ?>
 
 <section class="cpi-section cpi-section-light">
@@ -44,7 +39,7 @@ foreach ($featuredSixBlogs as $bPost) {
             <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
                 <span class="cpi-proj-total-pill">
                     <i class="bi bi-journal-text me-1" aria-hidden="true"></i>
-                    <?= count($featuredSixBlogs) ?> Technical Articles
+                    <?= count($featuredBlogs) ?> Technical Articles
                 </span>
             </div>
         </div>
@@ -69,14 +64,14 @@ foreach ($featuredSixBlogs as $bPost) {
         </div>
 
         <div class="row g-4 align-items-stretch" id="cpiBlogsGrid">
-            <?php foreach ($featuredSixBlogs as $idx => $post): ?>
+            <?php foreach ($featuredBlogs as $idx => $post): ?>
                 <div class="col-md-6 col-lg-4 cpi-blog-col"
                      data-category="<?= e($post['category']) ?>"
                      data-search="<?= e(strtolower($post['title'] . ' ' . $post['excerpt'] . ' ' . $post['category'])) ?>">
                     <article class="cpi-blog-card">
                         <div class="cpi-blog-media">
                             <img src="<?= e($post['image']) ?>" alt="<?= e($post['title']) ?>" width="1200" height="700" loading="lazy">
-                            <span class="cpi-blog-num">0<?= $idx + 1 ?></span>
+                            <span class="cpi-blog-num"><?= sprintf('%02d', $idx + 1) ?></span>
                             <span class="cpi-blog-time"><i class="bi bi-clock me-1" aria-hidden="true"></i><?= e($post['read_time']) ?></span>
                         </div>
                         <div class="cpi-blog-body">
