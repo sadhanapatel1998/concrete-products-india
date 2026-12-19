@@ -32,10 +32,6 @@ ob_start();
                 <div class="cpi-hero-bg" style="background-image: url('assets/images/banner/hero-1.jpg');"></div>
                 <div class="cpi-hero-gradient" aria-hidden="true"></div>
                 <div class="cpi-blueprint-grid" aria-hidden="true"></div>
-                <div class="cpi-hero-markers d-none d-lg-block" aria-hidden="true">
-                    <div>SYS // ENV-01</div>
-                    <div>28.6139° N, 77.2090° E</div>
-                </div>
                 <div class="container-xxl position-relative">
                     <div class="cpi-hero-content">
                         <div class="cpi-eyebrow cpi-eyebrow-light">

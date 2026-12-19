@@ -166,6 +166,12 @@ main,
 }
 
 @media (max-width: 1199.98px) {
+  .cpi-header.is-scrolled .cpi-brand-logo {
+    max-height: 50px;
+  }
+  .cpi-brand-logo {
+    max-height: 50px;
+  }
   .cpi-header-upper-inner {
     height: 70px;
   }
@@ -284,6 +290,75 @@ main,
   }
   .cpi-hero-bg {
     background-position: center center;
+  }
+  /* Mobile Card Layout for Govt/PSU BOQ Table on projects.php */
+  .cpi-gov-table-wrap {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    overflow: visible;
+  }
+  .cpi-gov-table thead {
+    display: none;
+  }
+  .cpi-gov-table,
+  .cpi-gov-table tbody {
+    display: block;
+    width: 100%;
+  }
+  .cpi-gov-table tbody tr {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.35rem 0.75rem;
+    align-items: start;
+    background: var(--cpi-white);
+    border: 1px solid var(--cpi-border);
+    border-left: 3.5px solid var(--cpi-accent);
+    border-radius: 8px;
+    padding: 0.95rem 1rem;
+    margin-bottom: 0.75rem;
+    box-shadow: var(--cpi-shadow-sm);
+  }
+  .cpi-gov-table tbody tr:last-child {
+    margin-bottom: 0;
+  }
+  .cpi-gov-table tbody td {
+    display: block;
+    padding: 0;
+    border: none;
+  }
+  .cpi-gov-table tbody td:nth-child(1) {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .cpi-gov-table tbody td:nth-child(1) .cpi-gov-sr {
+    background: var(--cpi-navy);
+    color: var(--cpi-accent);
+    border-color: var(--cpi-navy);
+  }
+  .cpi-gov-table tbody td:nth-child(2) {
+    grid-column: 2;
+    grid-row: 1;
+    font-size: 0.95rem;
+    line-height: 1.38;
+  }
+  .cpi-gov-table tbody td:nth-child(3) {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    padding-top: 0.55rem;
+    margin-top: 0.2rem;
+    border-top: 1px dashed var(--cpi-border);
+    font-size: 0.84rem;
+    line-height: 1.45;
+  }
+  .cpi-gov-table tbody td:nth-child(3)::before {
+    content: "Scope: ";
+    font-family: var(--cpi-font-heading);
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--cpi-primary);
   }
 }
 
