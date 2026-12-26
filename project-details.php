@@ -132,14 +132,47 @@ require __DIR__ . '/includes/page-banner.php';
                     </div>
                 <?php endif; ?>
 
+                <?php if (!empty($project['videos'])): ?>
+                    <div class="mt-5 mb-4">
+                        <div class="cpi-eyebrow">
+                            <span class="cpi-eyebrow-line" aria-hidden="true"></span>
+                            <span>SITE DOCUMENTATION</span>
+                        </div>
+                        <h3 class="h4 fw-bold mb-3">Project Videos &amp; Field Footage</h3>
+                        <div class="row g-3">
+                            <?php foreach ($project['videos'] as $vIdx => $vidPath): ?>
+                                <div class="col-6 col-md-4">
+                                    <div class="cpi-proj-video-card h-100">
+                                        <div class="cpi-proj-video-wrap">
+                                            <video controls playsinline preload="metadata" class="w-100">
+                                                <source src="<?= e($vidPath) ?>">
+                                                Your browser does not support HTML5 video playback.
+                                            </video>
+                                        </div>
+                                        <div class="cpi-proj-video-caption">
+                                            <span class="cpi-proj-video-tag">CLIP <?= sprintf('%02d', $vIdx + 1) ?></span>
+                                            <span><?= e(ucwords(str_replace(['-', '_'], ' ', pathinfo($vidPath, PATHINFO_FILENAME)))) ?></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            <?php endforeach; ?>
+                        </div>
+                    </div>
+                <?php endif; ?>
+
                 <?php if (!empty($project['gallery'])): ?>
                     <div class="mt-5 mb-4">
-                        <h3 class="h4 fw-bold mb-3">Project Gallery</h3>
+                        <div class="cpi-eyebrow">
+                            <span class="cpi-eyebrow-line" aria-hidden="true"></span>
+                            <span>PHOTOGRAPHIC RECORD</span>
+                        </div>
+                        <h3 class="h4 fw-bold mb-3">Project Gallery (<?= count($project['gallery']) ?> Photos)</h3>
                         <div class="row g-3">
-                            <?php foreach ($project['gallery'] as $img): ?>
-                                <div class="col-sm-6 col-md-4">
-                                    <a href="<?= e($img) ?>" class="glightbox d-block border rounded-2 overflow-hidden" data-gallery="project-gallery">
-                                        <img src="<?= e($img) ?>" alt="<?= e($project['title']) ?> photo" class="w-100">
+                            <?php foreach ($project['gallery'] as $gIdx => $img): ?>
+                                <div class="col-6 col-md-4">
+                                    <a href="<?= e($img) ?>" class="glightbox cpi-proj-gallery-item" data-gallery="project-gallery">
+                                        <img src="<?= e($img) ?>" alt="<?= e($project['title']) ?> site photo <?= $gIdx + 1 ?>" loading="lazy">
+                                        <span class="cpi-proj-gallery-zoom" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
                                     </a>
                                 </div>
                             <?php endforeach; ?>

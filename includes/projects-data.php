@@ -12,7 +12,35 @@ $projectCategories = [
     'commercial'     => 'Commercial',
 ];
 
+$vaishaliGallery = function_exists('getProjectMediaFiles')
+    ? getProjectMediaFiles('assets/images/projects/vaishali-stupa', ['jpg', 'jpeg', 'png', 'webp'])
+    : [];
+
+$vaishaliVideos = function_exists('getProjectMediaFiles')
+    ? getProjectMediaFiles('assets/videos/vaishali-stupa', ['mp4', 'webm', 'mov', 'm4v'])
+    : [];
+
 $projectsList = [
+    [
+        'slug'            => 'vaishali-buddha-samyak-darshan-dome-bihar',
+        'title'           => 'Buddha Samyak Darshan Museum & Stupa Dome, Vaishali',
+        'location'        => 'Vaishali, Bihar',
+        'category'        => 'government',
+        'category_label'  => 'Government',
+        'technical_focus' => '60,000 sq. ft. Sandstone Stupa Dome Waterproofing — Aliphatic Polyurethane System (~₹550.48 Cr Project)',
+        'approval_status' => 'approved',
+        'featured'        => true,
+        'image'           => 'assets/images/projects/vaishali-stupa/vaishali-buddha-stupa-exterior.jpeg',
+        'overview'        => 'Monumental ₹550.48 crore cultural and heritage complex in Vaishali, Bihar, featuring a 35.10-metre-tall earthquake-resistant stupa constructed with 42,373 hand-crafted sandstone blocks sourced from Vanshi Paharpur, Rajasthan. Built to enshrine the sacred bone relic of Lord Buddha (excavated between 1958 and 1962 at King Vishal\'s Fort) alongside an Odisha-sculpted grand Buddha statue and two dedicated museum buildings.',
+        'cpi_role'        => 'Waterproofing Consultant — System Specification, Material Selection & Technical Advisory for the ~60,000 sq. ft. Dome Periphery.',
+        'challenge'       => 'Protecting a 35.10-metre-high curved sandstone stupa dome (~60,000 sq. ft. periphery) composed of 42,373 individual stone blocks against monsoon ingress, UV radiation, and thermal cycling without compromising structural aesthetics.',
+        'investigation'   => 'Evaluation of sandstone substrate porosity, dome curvature drainage behaviour, and UV exposure conditions across the 60,000 sq. ft. periphery.',
+        'recommended_system' => 'Special aliphatic polyurethane (PU) primer followed by a UV-stable, elastomeric aliphatic polyurethane waterproofing coating across the ~60,000 sq. ft. dome periphery.',
+        'technical_approach' => 'Controlled surface preparation and priming of the curved sandstone dome followed by uniform multi-coat aliphatic polyurethane membrane application.',
+        'outcome'         => 'Ongoing landmark project of national and international importance in Vaishali, Bihar.',
+        'gallery'         => $vaishaliGallery,
+        'videos'          => $vaishaliVideos,
+    ],
     [
         'slug'            => 'delhi-high-court-s-block-zakir-hussain-marg',
         'title'           => 'Delhi High Court "S" Block (Triple Basement)',

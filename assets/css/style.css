@@ -4687,3 +4687,112 @@ a.cpi-consult-contact-val:hover {
 .cpi-btn-whatsapp:hover {
   color: var(--cpi-white);
 }
+
+/* ==========================================================================
+   PROJECT VIDEOS & PHOTO GALLERY (project-details.php)
+   ========================================================================== */
+.cpi-proj-video-card {
+  background: var(--cpi-navy);
+  border: 1px solid rgba(0, 163, 206, 0.28);
+  border-top: 3px solid var(--cpi-accent);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--cpi-shadow-card);
+}
+
+.cpi-proj-video-wrap {
+  background: #020b14;
+  aspect-ratio: 9 / 16;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cpi-proj-video-wrap video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cpi-proj-video-caption {
+  padding: 0.75rem 1rem;
+  display: grid;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.cpi-proj-video-tag {
+    background: rgba(0, 163, 206, 0.18);
+    color: var(--cpi-accent);
+    border: 1px solid rgba(0, 163, 206, 0.4);
+    font-family: var(--cpi-font-heading);
+    font-size: 0.68rem;
+    text-align: center;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    padding: 0.16rem 0.45rem;
+    border-radius: 3px;
+    flex-shrink: 0;
+    width: 90px;
+}
+
+.cpi-proj-gallery-item {
+  position: relative;
+  display: block;
+  aspect-ratio: 4 / 3;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid var(--cpi-border);
+  border-bottom: 3px solid var(--cpi-primary);
+  background: var(--cpi-navy);
+  transition:
+    transform var(--cpi-transition),
+    border-color var(--cpi-transition),
+    box-shadow var(--cpi-transition);
+}
+
+.cpi-proj-gallery-item:hover {
+  transform: translateY(-3px);
+  border-bottom-color: var(--cpi-accent);
+  box-shadow: var(--cpi-shadow-card);
+}
+
+.cpi-proj-gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.55s ease;
+}
+
+.cpi-proj-gallery-item:hover img {
+  transform: scale(1.06);
+}
+
+.cpi-proj-gallery-zoom {
+  position: absolute;
+  right: 0.6rem;
+  bottom: 0.6rem;
+  width: 32px;
+  height: 32px;
+  border-radius: 5px;
+  background: rgba(4, 19, 34, 0.88);
+  color: var(--cpi-accent);
+  border: 1px solid rgba(0, 163, 206, 0.45);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  opacity: 0.9;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.cpi-proj-gallery-item:hover .cpi-proj-gallery-zoom {
+  background: var(--cpi-accent);
+  color: var(--cpi-deep);
+}

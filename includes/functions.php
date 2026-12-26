@@ -78,3 +78,43 @@ function getCanonicalUrl(array $siteConfig, string $path = ''): string
     $cleanPath = ltrim($path, '/');
     return $cleanPath !== '' ? $base . '/' . $cleanPath : $base . '/';
 }
+
+/**
+ * Scan a project media directory for files with allowed extensions, excluding specified filenames.
+ */
+function getProjectMediaFiles(string $dirRelative, array $allowedExts, array $excludeFilenames = []): array
+{
+    $absDir = dirname(__DIR__) . DIRECTORY_SEPARATOR . str_replace(['/', '\\'], DIRECTORY_SEPARATOR, trim($dirRelative, '/\\'));
+    if (!is_dir($absDir)) {
+        return [];
+    }
+
+    $entries = @scandir($absDir);
+    if (!is_array($entries)) {
+        return [];
+    }
+
+    $excludeMap = array_flip(array_map('strtolower', $excludeFilenames));
+    $extMap     = array_flip(array_map('strtolower', $allowedExts));
+    $matched    = [];
+
+    foreach ($entries as $entry) {
+        if ($entry === '.' || $entry === '..') {
+            continue;
+        }
+        $fullPath = $absDir . DIRECTORY_SEPARATOR . $entry;
+        if (!is_file($fullPath)) {
+            continue;
+        }
+        if (isset($excludeMap[strtolower($entry)])) {
+            continue;
+        }
+        $ext = strtolower(pathinfo($entry, PATHINFO_EXTENSION));
+        if (isset($extMap[$ext])) {
+            $matched[] = trim($dirRelative, '/\\') . '/' . $entry;
+        }
+    }
+
+    natcasesort($matched);
+    return array_values($matched);
+}
